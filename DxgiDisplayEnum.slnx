@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DxgiDisplayEnum/DxgiDisplayEnum.vcxproj" Id="83adbfff-8220-4832-91e5-730fcba64fb6" />
+</Solution>
