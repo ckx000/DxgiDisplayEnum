@@ -1,0 +1,314 @@
+========================================
+DXGI Display / Adapter Mapping Tool
+========================================
+
+########################################
+# PART 1: DXGI EnumAdapters1
+########################################
+
+========================================
+DXGI Adapter Index : 0
+GPU Name           : Intel(R) UHD Graphics 630
+Vendor ID          : 0x8086
+Device ID          : 0x3e98
+Subsystem ID       : 0x951d1558
+Revision           : 0x0
+Adapter LUID       : 0x00000000-00015ad3
+Adapter LUID uint64: 88787
+Dedicated VRAM     : 128 MB
+Dedicated SysMem   : 0 MB
+Shared SysMem      : 16303 MB
+Flags              : 0x0 (NONE)
+
+  ---- DXGI Outputs ----
+
+  Output 0
+    DeviceName      : \\.\DISPLAY1
+    Attached        : TRUE
+    Coordinates     : 0, 0 -> 1920, 1080
+    Resolution      : 1920 x 1080
+    Rotation        : 1
+    HMONITOR        : 0x310019bb
+    Monitor Device   : \\.\DISPLAY1
+    Monitor Desc     : Generic PnP Monitor
+    Monitor DeviceID : MONITOR\CMN1602\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001
+    Monitor DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Class\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001
+    Output6 DeviceName : \\.\DISPLAY1
+    Output6 BitsPerColor: 8
+    Output6 ColorSpace : 0
+    Output6 Min Luminance: 0.5
+    Output6 Max Luminance: 270
+    Output6 Attached : TRUE
+========================================
+DXGI Adapter Index : 1
+GPU Name           : NVIDIA GeForce RTX 2070
+Vendor ID          : 0x10de
+Device ID          : 0x1f10
+Subsystem ID       : 0x951d1558
+Revision           : 0xa1
+Adapter LUID       : 0x00000000-00015f28
+Adapter LUID uint64: 89896
+Dedicated VRAM     : 8006 MB
+Dedicated SysMem   : 0 MB
+Shared SysMem      : 16303 MB
+Flags              : 0x0 (NONE)
+
+  ---- DXGI Outputs ----
+========================================
+DXGI Adapter Index : 2
+GPU Name           : Intel(R) UHD Graphics 630
+Vendor ID          : 0x8086
+Device ID          : 0x3e98
+Subsystem ID       : 0x951d1558
+Revision           : 0x0
+Adapter LUID       : 0x00000001-8084ec08
+Adapter LUID uint64: 6451162120
+Dedicated VRAM     : 128 MB
+Dedicated SysMem   : 0 MB
+Shared SysMem      : 16303 MB
+Flags              : 0x0 (NONE)
+
+  ---- DXGI Outputs ----
+========================================
+DXGI Adapter Index : 3
+GPU Name           : Microsoft Basic Render Driver
+Vendor ID          : 0x1414
+Device ID          : 0x8c
+Subsystem ID       : 0x0
+Revision           : 0x0
+Adapter LUID       : 0x00000000-00015f03
+Adapter LUID uint64: 89859
+Dedicated VRAM     : 0 MB
+Dedicated SysMem   : 0 MB
+Shared SysMem      : 16303 MB
+Flags              : 0x2 (SOFTWARE )
+
+  ---- DXGI Outputs ----
+
+
+########################################
+# PART 2: EnumAdapterByGpuPreference
+########################################
+
+
+========================================
+GPU Preference: MINIMUM_POWER
+========================================
+
+Adapter 0
+  GPU Name      : Intel(R) UHD Graphics 630
+  Vendor ID     : 0x8086
+  Device ID     : 0x3e98
+  Adapter LUID  : 0x00000000-00015ad3
+  LUID uint64   : 88787
+  Flags         : 0x0
+
+Adapter 1
+  GPU Name      : NVIDIA GeForce RTX 2070
+  Vendor ID     : 0x10de
+  Device ID     : 0x1f10
+  Adapter LUID  : 0x00000000-00015f28
+  LUID uint64   : 89896
+  Flags         : 0x0
+
+Adapter 2
+  GPU Name      : Microsoft Basic Render Driver
+  Vendor ID     : 0x1414
+  Device ID     : 0x8c
+  Adapter LUID  : 0x00000000-00015f03
+  LUID uint64   : 89859
+  Flags         : 0x2
+
+Adapter 3
+  GPU Name      : Intel(R) UHD Graphics 630
+  Vendor ID     : 0x8086
+  Device ID     : 0x3e98
+  Adapter LUID  : 0x00000001-8084ec08
+  LUID uint64   : 6451162120
+  Flags         : 0x0
+
+========================================
+GPU Preference: HIGH_PERFORMANCE
+========================================
+
+Adapter 0
+  GPU Name      : NVIDIA GeForce RTX 2070
+  Vendor ID     : 0x10de
+  Device ID     : 0x1f10
+  Adapter LUID  : 0x00000000-00015f28
+  LUID uint64   : 89896
+  Flags         : 0x0
+
+Adapter 1
+  GPU Name      : Intel(R) UHD Graphics 630
+  Vendor ID     : 0x8086
+  Device ID     : 0x3e98
+  Adapter LUID  : 0x00000000-00015ad3
+  LUID uint64   : 88787
+  Flags         : 0x0
+
+Adapter 2
+  GPU Name      : Microsoft Basic Render Driver
+  Vendor ID     : 0x1414
+  Device ID     : 0x8c
+  Adapter LUID  : 0x00000000-00015f03
+  LUID uint64   : 89859
+  Flags         : 0x2
+
+Adapter 3
+  GPU Name      : Intel(R) UHD Graphics 630
+  Vendor ID     : 0x8086
+  Device ID     : 0x3e98
+  Adapter LUID  : 0x00000001-8084ec08
+  LUID uint64   : 6451162120
+  Flags         : 0x0
+
+
+########################################
+# PART 3: Win32 EnumDisplayDevicesW
+########################################
+
+========================================
+Display Adapter 0
+  DeviceName     : \\.\DISPLAY1
+  DeviceString   : Intel(R) UHD Graphics 630
+  DeviceID       : PCI\VEN_8086&DEV_3E98&SUBSYS_951D1558&REV_00
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD9491-3A9C-11EE-9DAC-FA568B1CD1FA}\0000
+  StateFlags     : 0x5
+
+    Monitor 0
+      DeviceName   : \\.\DISPLAY1\Monitor0
+      DeviceString : Generic PnP Monitor
+      DeviceID     : MONITOR\CMN1602\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001
+      DeviceKey    : \Registry\Machine\System\CurrentControlSet\Control\Class\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001
+      StateFlags   : 0x3
+========================================
+Display Adapter 1
+  DeviceName     : \\.\DISPLAY2
+  DeviceString   : Intel(R) UHD Graphics 630
+  DeviceID       : PCI\VEN_8086&DEV_3E98&SUBSYS_951D1558&REV_00
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD9491-3A9C-11EE-9DAC-FA568B1CD1FA}\0001
+  StateFlags     : 0x0
+========================================
+Display Adapter 2
+  DeviceName     : \\.\DISPLAY3
+  DeviceString   : Intel(R) UHD Graphics 630
+  DeviceID       : PCI\VEN_8086&DEV_3E98&SUBSYS_951D1558&REV_00
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD9491-3A9C-11EE-9DAC-FA568B1CD1FA}\0002
+  StateFlags     : 0x0
+========================================
+Display Adapter 3
+  DeviceName     : \\.\DISPLAY4
+  DeviceString   : NVIDIA GeForce RTX 2070
+  DeviceID       : PCI\VEN_10DE&DEV_1F10&SUBSYS_951D1558&REV_A1
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD94B8-3A9C-11EE-9DAC-FA568B1CD1FA}\0000
+  StateFlags     : 0x0
+========================================
+Display Adapter 4
+  DeviceName     : \\.\DISPLAY5
+  DeviceString   : NVIDIA GeForce RTX 2070
+  DeviceID       : PCI\VEN_10DE&DEV_1F10&SUBSYS_951D1558&REV_A1
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD94B8-3A9C-11EE-9DAC-FA568B1CD1FA}\0001
+  StateFlags     : 0x0
+========================================
+Display Adapter 5
+  DeviceName     : \\.\DISPLAY6
+  DeviceString   : NVIDIA GeForce RTX 2070
+  DeviceID       : PCI\VEN_10DE&DEV_1F10&SUBSYS_951D1558&REV_A1
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD94B8-3A9C-11EE-9DAC-FA568B1CD1FA}\0002
+  StateFlags     : 0x0
+========================================
+Display Adapter 6
+  DeviceName     : \\.\DISPLAY7
+  DeviceString   : NVIDIA GeForce RTX 2070
+  DeviceID       : PCI\VEN_10DE&DEV_1F10&SUBSYS_951D1558&REV_A1
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{CDAD94B8-3A9C-11EE-9DAC-FA568B1CD1FA}\0003
+  StateFlags     : 0x0
+========================================
+Display Adapter 7
+  DeviceName     : \\.\DISPLAY8
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0000
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 8
+  DeviceName     : \\.\DISPLAY9
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0001
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 9
+  DeviceName     : \\.\DISPLAY10
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0002
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 10
+  DeviceName     : \\.\DISPLAY11
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0003
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 11
+  DeviceName     : \\.\DISPLAY12
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0004
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 12
+  DeviceName     : \\.\DISPLAY13
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0005
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 13
+  DeviceName     : \\.\DISPLAY14
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0006
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 14
+  DeviceName     : \\.\DISPLAY15
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0007
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 15
+  DeviceName     : \\.\DISPLAY16
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0008
+  StateFlags     : 0x8000000
+========================================
+Display Adapter 16
+  DeviceName     : \\.\DISPLAY17
+  DeviceString   : GameViewer Virtual Display Adapter
+  DeviceID       : Root\GameViewerIddDriver
+  DeviceKey      : \Registry\Machine\System\CurrentControlSet\Control\Video\{37A975B7-98AA-11F1-9E26-14F6D8407283}\0009
+  StateFlags     : 0x8000000
+
+
+########################################
+# PART 4: HMONITOR -> DISPLAY mapping
+########################################
+
+Monitor 0
+  HMONITOR : 0x310019bb
+  Device   : \\.\DISPLAY1
+  Rect     : 0, 0 -> 1920, 1080
+  Size     : 1920 x 1080
+
+
+========================================
+Enumeration complete.
+========================================
+
+Press ENTER to exit...
