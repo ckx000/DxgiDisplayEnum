@@ -1,0 +1,879 @@
+[2026-08-17 17:08:38.576][I 37764][controlled] Init streamer version:V4.4.4 nrd-webrtc version:5405.0.177 success
+[2026-08-17 17:08:38.632][I 37764][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:38.632][I 37764][controlled] no more dx11 adapter,current index: 4
+[2026-08-17 17:08:38.632][I 37764][controlled] NVIDIA NVENC has 1 gpu devices
+[2026-08-17 17:08:38.632][I 37764][controlled] vendor NVIDIA NVENC device id 7952 adapter id 89896
+[2026-08-17 17:08:38.632][I 37764][controlled] INTEL QSV has 2 gpu devices
+[2026-08-17 17:08:38.632][I 37764][controlled] vendor INTEL QSV device id 16024 adapter id 88787
+[2026-08-17 17:08:38.632][I 37764][controlled] vendor INTEL QSV device id 16024 adapter id 6451162120
+[2026-08-17 17:08:38.632][I 37764][controlled] Software has 1 gpu devices
+[2026-08-17 17:08:38.632][I 37764][controlled] vendor Software device id 140 adapter id 89859
+[2026-08-17 17:08:38.632][I 37764][controlled] Initialize, device info:Intel(R) Core(TM) i5-9400 CPU @ 2.90GHz|nvidia geforce rtx 2070|32.0.15.6636|20241203000000.000000-000|intel(r) uhd graphics 630|31.0.101.2135|20250306000000.000000-000
+[2026-08-17 17:08:38.632][I 37764][controlled] ConfigUtils, config file open success
+[2026-08-17 17:08:38.632][I 37764][controlled] ConfigUtils, config_json={
+  "disable_h265_codec": [
+      {
+          "enable": true,
+          "roles": [
+            "controller"
+          ],
+          "platforms": [
+              "windows"
+          ],
+          "graphic_cards": [
+              "gtx\\s*6",
+              "gt\\s*6",
+              "gtx\\s*7",
+              "gt\\s*7",
+              "gtx\\s*8",
+              "gt\\s*8",
+              "gtx\\s*9",
+              "gt\\s*9",
+              "nvidia\\s*quadro"
+          ]
+      }
+  ],
+  "set_max_decoder_cap": [
+      {
+          "enable": true,
+          "platforms": [
+              "android"
+          ],
+          "brands": [
+              "lenovo"
+          ],
+          "models": [
+              "tb371fc"
+          ]
+      }
+  ]
+}
+[2026-08-17 17:08:38.633][I 37764][controlled] [session:1] create room signal server size :3 token length: 1496
+[2026-08-17 17:08:38.633][I 21280][controlled] streamer Streamer IO coroutine thread before running
+[2026-08-17 17:08:38.653][I 21280][controlled] nvidia driver 566.36 build branch r566_31 nvapi NVidia Complete Version 1.10 load successfully try to load setting
+[2026-08-17 17:08:38.955][E 21280][controlled] nvapi error NVAPI_PROFILE_NOT_FOUND
+[2026-08-17 17:08:38.955][I 21280][controlled] Create application nv profile if missing
+[2026-08-17 17:08:38.955][I 21280][controlled] current process name path C:\Program Files\Netease\GameViewer\bin\GameViewerServer.exe
+[2026-08-17 17:08:38.955][E 21280][controlled] nvapi error NVAPI_EXECUTABLE_NOT_FOUND
+[2026-08-17 17:08:38.955][E 21280][controlled] create application info if nv drs missing
+[2026-08-17 17:08:38.955][E 21280][controlled] nvapi error NVAPI_SETTING_NOT_FOUND
+[2026-08-17 17:08:38.955][I 21280][controlled] current nv drs setting p state not max try to set PREFERRED_PSTATE_PREFER_MAX
+[2026-08-17 17:08:38.973][I 21280][controlled] nv drs PREFERRED_PSTATE_ID to PREFERRED_PSTATE_PREFER_MAX success
+[2026-08-17 17:08:38.988][E 21280][controlled] failed to save settings
+[2026-08-17 17:08:38.993][I 21280][controlled] GPU fingerprint: 4 adapters, hash=15cd5d87ad209508
+[2026-08-17 17:08:38.993][I 21280][controlled] returning 25 encoder capabilities from cache
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H264 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H264 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H264 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder SoftWare adapter:0 codec:H264 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H264 chroma_sampling:1 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H264 chroma_sampling:1 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H264 chroma_sampling:1 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H264 chroma_sampling:3 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H264 chroma_sampling:3 bit_depth:8 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H264 chroma_sampling:3 bit_depth:8 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H264 chroma_sampling:3 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H264 chroma_sampling:3 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H264 chroma_sampling:3 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H265 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H265 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H265 chroma_sampling:1 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H265 chroma_sampling:1 bit_depth:10 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H265 chroma_sampling:1 bit_depth:10 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H265 chroma_sampling:1 bit_depth:10 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H265 chroma_sampling:3 bit_depth:8 support:true
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H265 chroma_sampling:3 bit_depth:8 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H265 chroma_sampling:3 bit_depth:8 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Nvenc V11 adapter:89896 codec:H265 chroma_sampling:3 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:88787 codec:H265 chroma_sampling:3 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 21280][controlled] encoder Intel Qsv adapter:6451162120 codec:H265 chroma_sampling:3 bit_depth:10 support:false
+[2026-08-17 17:08:38.993][I 25480][controlled] streamer::AudioDeviceModuleImpl::Create
+[2026-08-17 17:08:38.993][I 25480][controlled] streamer::AudioDeviceModuleImpl::AudioDeviceModuleImpl
+[2026-08-17 17:08:38.993][I 25480][controlled] streamer::AudioDeviceModuleImpl::CreatePlatformSpecificObjects
+[2026-08-17 17:08:38.995][I 25480][controlled] create speaker input and microphone output
+[2026-08-17 17:08:38.995][I 25480][controlled] streamer::CoreAudioBase::CoreAudioBase [Output]
+[2026-08-17 17:08:38.995][I 25480][controlled] Automatic restart: true
+[2026-08-17 17:08:38.995][I 25480][controlled] Windows version: 5
+[2026-08-17 17:08:39.005][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::DesktopAudioCapturer
+[2026-08-17 17:08:39.005][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::AudioDeviceTemplate
+[2026-08-17 17:08:39.005][I 25480][controlled] streamer::AudioDeviceModuleImpl::AttachAudioBuffer
+[2026-08-17 17:08:39.005][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::AttachAudioBuffer
+[2026-08-17 17:08:39.005][I 25480][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::AttachAudioBuffer
+[2026-08-17 17:08:39.005][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::AttachAudioBuffer
+[2026-08-17 17:08:39.041][I 25480][controlled] current default audio device support channel:2 volume_control:true 48khz 16bit :true
+[2026-08-17 17:08:39.041][I 25480][controlled] stereo supported, add opus stereo encoder support
+[2026-08-17 17:08:39.041][I 25480][controlled] stereo supported, add opus stereo decoder support
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::Init
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Initialized
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::AttachAudioBuffer
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::AttachAudioBuffer
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::AttachAudioBuffer
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Init
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::Init
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::Init
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::SetPlayoutDevice
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::SetPlayoutDevice
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::SetDevice
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::InitSpeaker
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::InitSpeaker
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::StereoPlayoutIsAvailable
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StereoPlayoutIsAvailable
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::StereoPlayoutIsAvailable (true)
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::SetStereoPlayout (true)
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::PlayoutIsInitialized
+[2026-08-17 17:08:39.041][W 25480][controlled] unable to set stereo mode while playing side is initialized
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceModuleImpl::SetRecordingDevice
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::SetRecordingDevice
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::SetDevice : DefaultCommunication 
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::SetDevice : 0
+[2026-08-17 17:08:39.041][I 25480][controlled] streamer::CoreAudioBase::SetDeviceInternal [Output]:index=0 (Default)
+[2026-08-17 17:08:39.044][I 25480][controlled] Number of render devices: 1
+[2026-08-17 17:08:39.044][I 25480][controlled] CreateDeviceInternal: id=default, flow=Render, role=Console
+[2026-08-17 17:08:39.050][I 25480][controlled] index=0 (Default) => device_id:{0.0.0.00000000}.{1523d980-85da-42fe-addc-0c6d8e0b52cf}
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::InitMicrophone
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::InitMicrophone
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::StereoRecordingIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StereoRecordingIsAvailable
+[2026-08-17 17:08:39.050][E 25480][controlled] Recording stream is not opened
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::SetStereoRecording (false)
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::RecordingIsInitialized
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::RecordingIsInitialized
+[2026-08-17 17:08:39.050][E 25480][controlled] unable to set stereo mode after recording is initialized
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::RegisterAudioCallback
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInAECIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAECIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] output: false
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInAGCIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAGCIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] output: false
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInNSIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInNSIsAvailable
+[2026-08-17 17:08:39.050][I 25480][controlled] output: false
+[2026-08-17 17:08:39.050][I 21280][controlled] create pc factory 30ae success
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::Create
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::AudioDeviceModuleImpl
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::CreatePlatformSpecificObjects
+[2026-08-17 17:08:39.051][I 11156][controlled] create speaker input and microphone output
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::CoreAudioBase::CoreAudioBase [Output]
+[2026-08-17 17:08:39.051][I 11156][controlled] Automatic restart: true
+[2026-08-17 17:08:39.051][I 11156][controlled] Windows version: 5
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::DesktopAudioCapturer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::AudioDeviceTemplate
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] stereo supported, add opus stereo encoder support
+[2026-08-17 17:08:39.051][I 11156][controlled] stereo supported, add opus stereo decoder support
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::Init
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Initialized
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::AttachAudioBuffer
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Init
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::Init
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::Init
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::SetPlayoutDevice
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::SetPlayoutDevice
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::renderer::audio::VirtualMicrophoneRenderer::SetDevice
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::InitSpeaker
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::InitSpeaker
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::StereoPlayoutIsAvailable
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StereoPlayoutIsAvailable
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::StereoPlayoutIsAvailable (true)
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::SetStereoPlayout (true)
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::PlayoutIsInitialized
+[2026-08-17 17:08:39.051][W 11156][controlled] unable to set stereo mode while playing side is initialized
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceModuleImpl::SetRecordingDevice
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::SetRecordingDevice
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::SetDevice : DefaultCommunication 
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::SetDevice : 0
+[2026-08-17 17:08:39.051][I 11156][controlled] streamer::CoreAudioBase::SetDeviceInternal [Output]:index=0 (Default)
+[2026-08-17 17:08:39.054][I 11156][controlled] Number of render devices: 1
+[2026-08-17 17:08:39.054][I 11156][controlled] CreateDeviceInternal: id=default, flow=Render, role=Console
+[2026-08-17 17:08:39.061][I 11156][controlled] index=0 (Default) => device_id:{0.0.0.00000000}.{1523d980-85da-42fe-addc-0c6d8e0b52cf}
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::InitMicrophone
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::InitMicrophone
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::StereoRecordingIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StereoRecordingIsAvailable
+[2026-08-17 17:08:39.061][E 11156][controlled] Recording stream is not opened
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::SetStereoRecording (false)
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::RecordingIsInitialized
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::capture::audio::DesktopAudioCapturer::RecordingIsInitialized
+[2026-08-17 17:08:39.061][E 11156][controlled] unable to set stereo mode after recording is initialized
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::RegisterAudioCallback
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::BuiltInAECIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAECIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] output: false
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::BuiltInAGCIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAGCIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] output: false
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceModuleImpl::BuiltInNSIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInNSIsAvailable
+[2026-08-17 17:08:39.061][I 11156][controlled] output: false
+[2026-08-17 17:08:39.061][I 21280][controlled] create pc factory 0cd9 success
+[2026-08-17 17:08:39.061][I 21280][controlled] [session:1] signal connection connection timeout 16000 retry delay 1000 signal servers 3
+[2026-08-17 17:08:39.061][I 21280][controlled] [session:1] start to create session 
+[2026-08-17 17:08:39.061][I 21280][controlled] [session:1] start connect to signal
+[2026-08-17 17:08:39.061][I 21280][controlled] [session:1] signal connection connecting timeout 16000ms
+[2026-08-17 17:08:39.061][I 21280][controlled] [session:1] connection state error_code 9000 
+[2026-08-17 17:08:39.061][I  1608][controlled] [session:1] connecting to signal server
+[2026-08-17 17:08:39.061][I  1608][controlled] [session:1] on_tls_init 
+[2026-08-17 17:08:39.061][I 21280][controlled] [session:1] signal connection state change state 1 error_code 9000 
+[2026-08-17 17:08:39.062][I  1608][controlled] [session:1] on_socket_init 
+[2026-08-17 17:08:39.125][I  1608][controlled] [session:1] on_tcp_init 
+[2026-08-17 17:08:39.125][I  1608][controlled] TLS handshake start
+[2026-08-17 17:08:39.154][I  1608][controlled] TLS handshake done, version: TLSv1.2 cipher: ECDHE-ECDSA-AES128-GCM-SHA256
+[2026-08-17 17:08:39.173][I  1608][controlled] [session:1] Connected.
+[2026-08-17 17:08:39.173][I  1608][controlled] [session:1] socket client open success
+[2026-08-17 17:08:39.173][I  1608][controlled] [session:1] received handshake now...
+[2026-08-17 17:08:39.202][I  1608][controlled] [session:1] Received Message type (Connect)
+[2026-08-17 17:08:39.202][I  1608][controlled] [session:1] socket open :/
+[2026-08-17 17:08:39.202][I  1608][controlled] h[1] socket.io  connected send remain packet 0
+[2026-08-17 17:08:39.202][I 21280][controlled] [session:1] connection state error_code 9002 
+[2026-08-17 17:08:39.202][I 21280][controlled] [session:1] GeoLocationManager: Start detecting user location...
+[2026-08-17 17:08:39.212][I 21280][controlled] got network, name: 0, description: et_8_dgzs Tunnel, adpater_type: 0, ip: 10.1.1.6
+[2026-08-17 17:08:39.212][I 21280][controlled] got network, name: 1, description: ZeroTier Virtual Port, adpater_type: 8, ip: 10.1.0.6
+[2026-08-17 17:08:39.212][I 21280][controlled] got network, name: 2, description: Intel(R) Wi-Fi 6 AX200 160MHz, adpater_type: 2, ip: 240e:371:4b:f320:9031:f20f:65a5:6e20
+[2026-08-17 17:08:39.212][I 21280][controlled] got network, name: 2, description: Intel(R) Wi-Fi 6 AX200 160MHz, adpater_type: 2, ip: 10.0.0.8
+[2026-08-17 17:08:39.212][I 21280][controlled] got network, name: 3, description: Software Loopback Interface 1, adpater_type: 16, ip: ::1
+[2026-08-17 17:08:39.212][I 21280][controlled] got network, name: 3, description: Software Loopback Interface 1, adpater_type: 16, ip: 127.0.0.1
+[2026-08-17 17:08:39.212][I 21280][controlled] get filtered network, name: 0, description: et_8_dgzs Tunnel, adapter type: 0
+[2026-08-17 17:08:39.212][I 21280][controlled] get filtered network, name: 1, description: ZeroTier Virtual Port, adapter type: 8
+[2026-08-17 17:08:39.212][I 21280][controlled] get filtered network, name: 2, description: Intel(R) Wi-Fi 6 AX200 160MHz, adapter type: 2
+[2026-08-17 17:08:39.212][I 21280][controlled] get filtered network, name: 2, description: Intel(R) Wi-Fi 6 AX200 160MHz, adapter type: 2
+[2026-08-17 17:08:39.212][I 21280][controlled] get filtered network, name: 3, description: Software Loopback Interface 1, adapter type: 16
+[2026-08-17 17:08:39.212][I 21280][controlled] get filtered network, name: 3, description: Software Loopback Interface 1, adapter type: 16
+[2026-08-17 17:08:39.212][I 21280][controlled] Success bind to ip: 10.0.0.8
+[2026-08-17 17:08:39.212][I 21280][controlled] [session:1] signal connection state change state 2 error_code 9002 
+[2026-08-17 17:08:39.212][I 21280][controlled] [session:1] signal connection success
+[2026-08-17 17:08:39.212][I 21280][controlled] [session:1] start connect to login
+[2026-08-17 17:08:39.212][I 21280][controlled] [session:1] connection state error_code 9003 
+[2026-08-17 17:08:39.212][I 21280][controlled] [session:1] signal connection login get room info
+[2026-08-17 17:08:39.240][I  1608][controlled] [session:1] Received Message type (ACK)
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] connection state error_code 9004 
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] aebgqu7vyaacyj3o login room 6a82cf975a8a4e29d6e0f6c4 success room version 4.37.0.9232 cost=140
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] start  signal event listener
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] start signal connection loop for reconnect key
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] network probe loop start
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] [NetworkProbeLoop] creating UDP socket
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] [NetworkProbeLoop] fetching echo servers
+[2026-08-17 17:08:39.240][I 21280][controlled] [session:1] created room successfully
+[2026-08-17 17:08:39.280][I 21280][controlled] [session:1] success get exit ip: 106.106.106.106, region: 1
+[2026-08-17 17:08:39.280][I 21280][controlled] [session:1] [ice:0] ice connection not found
+[2026-08-17 17:08:39.282][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:39.302][I 21280][controlled] [session:1] [NetworkProbeLoop] starting parallel send/recv, 41 echo servers, expected_total=1230, send_timeout=12300ms, recv_timeout=13300ms
+[2026-08-17 17:08:39.302][I 21280][controlled] [session:1] [NetworkProbeLoop] send_ping begin: expected_ping_times=30, endpoints=41
+[2026-08-17 17:08:39.302][I 21280][controlled] [session:1] [NetworkProbeLoop] receive_loop begin [sock_open:true] expected_total=1230
+[2026-08-17 17:08:39.305][I  1608][controlled] [session:1] Received Message type (ACK)
+[2026-08-17 17:08:40.244][I 21280][controlled] [session:1] [NetworkProbeLoop] send_ping completed: total packets sent=1230
+[2026-08-17 17:08:40.282][I 21280][controlled] [session:1] [NetworkProbeLoop] receive_loop: all 1230 packets received, early exit
+[2026-08-17 17:08:40.282][I 21280][controlled] [session:1] [NetworkProbeLoop] all packets received before timeout
+[2026-08-17 17:08:40.347][I 21280][controlled] [session:1] [NetworkProbeLoop] waiting 1800s for next echo server refresh
+[2026-08-17 17:08:42.893][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:42.929][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:42.929][I  1608][controlled] [session:1] receive be-controlled event
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] receive be-controlled event 
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] [a:6e4e5571-93b3-4a4d-8dc5-0d2ca5a875d2] [i:a36f1770fb474f1ea67f03d84f6a08fd] receive new control client id aecgvatc2ybblne5  
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] [a:6e4e5571] [i:a36f1770] collect 7 ice servers force relay false
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] [ice:1] peer connection ice connecting
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] [ice:1] ice connection not found
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 1 ec: 9008 
+[2026-08-17 17:08:42.929][I 21280][controlled] [session:1] connection state error_code 9008 
+[2026-08-17 17:08:42.930][I  6988][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:42.932][I  6988][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:42.932][I  6988][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:42.932][I  6988][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:42.932][I  6988][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:42.932][I  6988][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:42.933][I 25480][controlled] streamer::AudioDeviceModuleImpl::StopRecording
+[2026-08-17 17:08:42.933][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StopRecording
+[2026-08-17 17:08:42.933][I 25480][controlled] output: 0
+[2026-08-17 17:08:42.933][I 25480][controlled] streamer::AudioDeviceModuleImpl::StopPlayout
+[2026-08-17 17:08:42.933][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Playing
+[2026-08-17 17:08:42.933][I 25480][controlled] output:  0
+[2026-08-17 17:08:42.936][I 21280][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:42.936][I 21280][controlled] NVIDIA GeForce RTX 2070 adapter index 0 device id 7952 adapterUID 89896 user mode driver version 32.0.15.6636
+[2026-08-17 17:08:42.936][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 1 device id 16024 adapterUID 88787 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:42.936][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 2 device id 16024 adapterUID 6451162120 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:42.937][I 21280][controlled] Microsoft Basic Render Driver adapter index 3 device id 140 adapterUID 89859 user mode driver version 6.2.19041.5794
+[2026-08-17 17:08:42.937][I 21280][controlled] DXGI ERROR NOT FOUND when EnumAdapters 4
+[2026-08-17 17:08:42.937][I 21280][controlled] dxgi total 4 adapters 
+[2026-08-17 17:08:42.940][E 21280][controlled] failed to EnumDisplayDevicesW 0 screen_id 17
+[2026-08-17 17:08:42.940][I 21280][controlled] [session:1] [a:6e4e5571] [i:a36f1770] dual negotiate result {"remote_display_info":[{"id":0,"fps":60,"type":0,"hdr":-1},{"id":1,"fps":60,"type":0,"hdr":-1}],"local_display_info":[{"id":0,"fps":60,"type":0,"hdr":-1}],"frame_quality_capability":[{"chroma_sampling":1,"bit_depth":8,"video_codec":1,"max_width":3840,"max_height":2160,"max_frame_quality":4,"result":0},{"chroma_sampling":1,"bit_depth":10,"video_codec":1,"max_width":1920,"max_height":1080,"max_frame_quality":-1,"result":-3},{"chroma_sampling":3,"bit_depth":8,"video_codec":1,"max_width":1920,"max_height":1080,"max_frame_quality":2,"result":0},{"chroma_sampling":3,"bit_depth":10,"video_codec":1,"max_width":1920,"max_height":1080,"max_frame_quality":-1,"result":-3},{"chroma_sampling":1,"bit_depth":8,"video_codec":2,"max_width":3840,"max_height":2160,"max_frame_quality":4,"result":0},{"chroma_sampling":1,"bit_depth":10,"video_codec":2,"max_width":1920,"max_height":1080,"max_frame_quality":-1,"result":-3},{"chroma_sampling":3,"bit_depth":8,"video_codec":2,"max_width":1920,"max_height":1080,"max_frame_quality":-1,"result":-3},{"chroma_sampling":3,"bit_depth":10,"video_codec":2,"max_width":1920,"max_height":1080,"max_frame_quality":-1,"result":-3}]}
+[2026-08-17 17:08:42.940][I 21280][controlled] [session:1] [ice:1]  start streamer data channel event listener
+[2026-08-17 17:08:42.940][I 21280][controlled] [session:1] [ice:1]  start stats upload loop
+[2026-08-17 17:08:42.940][I 21280][controlled] [session:1] [ice:1] add promise type 4 size 1
+[2026-08-17 17:08:42.940][I 21280][controlled] [session:1] [ice:1] add promise type 3 size 1
+[2026-08-17 17:08:42.941][E  6988][controlled] [session:1] no selected_candidate_pair found
+[2026-08-17 17:08:42.945][I 21280][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:42.945][I 21280][controlled] NVIDIA GeForce RTX 2070 adapter index 0 device id 7952 adapterUID 89896 user mode driver version 32.0.15.6636
+[2026-08-17 17:08:42.946][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 1 device id 16024 adapterUID 88787 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:42.946][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 2 device id 16024 adapterUID 6451162120 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:42.946][I 21280][controlled] Microsoft Basic Render Driver adapter index 3 device id 140 adapterUID 89859 user mode driver version 6.2.19041.5794
+[2026-08-17 17:08:42.946][I 21280][controlled] DXGI ERROR NOT FOUND when EnumAdapters 4
+[2026-08-17 17:08:42.946][I 21280][controlled] dxgi total 4 adapters 
+[2026-08-17 17:08:42.953][E 21280][controlled] failed to EnumDisplayDevicesW 0 screen_id 17
+[2026-08-17 17:08:42.954][I 21280][controlled] [session:1] [ice:1] display infos changed 
+[2026-08-17 17:08:42.954][I 21280][controlled] [session:1] forward settings event name:device_capability event:{"display_info":[{"id":0,"fps":60,"type":0,"hdr":-1}],"video_codec_capability":[{"video_codec":1,"width":3840,"height":2160,"chroma_sampling":1,"bit_depth":8,"codec_impl":1},{"video_codec":1,"width":0,"height":0,"chroma_sampling":1,"bit_depth":10,"codec_impl":1},{"video_codec":1,"width":3840,"height":2160,"chroma_sampling":3,"bit_depth":8,"codec_impl":1},{"video_codec":1,"width":0,"height":0,"chroma_sampling":3,"bit_depth":10,"codec_impl":1},{"video_codec":2,"width":3840,"height":2160,"chroma_sampling":1,"bit_depth":8,"codec_impl":1},{"video_codec":2,"width":3840,"height":2160,"chroma_sampling":1,"bit_depth":10,"codec_impl":1},{"video_codec":2,"width":3840,"height":2160,"chroma_sampling":3,"bit_depth":8,"codec_impl":1},{"video_codec":2,"width":0,"height":0,"chroma_sampling":3,"bit_depth":10,"codec_impl":1}],"ice_id":"a36f1770fb474f1ea67f03d84f6a08fd"}
+[2026-08-17 17:08:42.980][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:42.980][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:42.980][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:42.980][I 21280][controlled] sdp successfully decompressed data: 1314 -> 12615 bytes cost=46us
+[2026-08-17 17:08:42.980][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] received offer restart_ice: false
+[2026-08-17 17:08:42.980][I 21280][controlled] [session:1] [ice:1] peer connection have offer
+[2026-08-17 17:08:42.980][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 2 ec: 9011 
+[2026-08-17 17:08:42.980][I 21280][controlled] [session:1] connection state error_code 9011 
+[2026-08-17 17:08:43.001][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] signaling state change : have-remote-offer
+[2026-08-17 17:08:43.001][I 25480][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:43.002][I 25480][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:43.002][I 25480][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:43.002][I 25480][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:43.002][I 25480][controlled] VideoEncoderFactory h265 supported
+[2026-08-17 17:08:43.002][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] On Add Track from remote :86bd7616-1c61-470e-aca3-ef29c291607e
+[2026-08-17 17:08:43.002][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] set remote offer success
+[2026-08-17 17:08:43.003][I 21280][controlled] [session:1] [ice:1] peer connection have answer
+[2026-08-17 17:08:43.003][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 3 ec: 9012 
+[2026-08-17 17:08:43.003][I 21280][controlled] [session:1] connection state error_code 9012 
+[2026-08-17 17:08:43.007][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] send answer restart_ice: false
+[2026-08-17 17:08:43.007][I 21280][controlled] sdp successfully compressed data: 13152 -> 1544 bytes cost=206us 
+[2026-08-17 17:08:43.007][I 21280][controlled] [session:1] [ice:1] start send candidates
+[2026-08-17 17:08:43.007][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] start 12s countdown 
+[2026-08-17 17:08:43.007][I 21280][controlled] [session:1] [ice:1] add promise type 1 size 1
+[2026-08-17 17:08:43.007][I 21280][controlled] [session:1] [ice:1] add promise type 2 size 1
+[2026-08-17 17:08:43.008][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] signaling state change : stable
+[2026-08-17 17:08:43.009][I 25480][controlled] create audio encoder num channels: 2 payload type: 111
+[2026-08-17 17:08:43.009][I 25480][controlled] streamer::AudioDeviceModuleImpl::Playing
+[2026-08-17 17:08:43.009][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Playing
+[2026-08-17 17:08:43.009][I 25480][controlled] streamer::AudioDeviceModuleImpl::InitPlayout
+[2026-08-17 17:08:43.009][I 25480][controlled] streamer::AudioDeviceModuleImpl::PlayoutIsInitialized
+[2026-08-17 17:08:43.009][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::PlayoutIsInitialized
+[2026-08-17 17:08:43.009][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.009][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.009][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.009][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 1
+[2026-08-17 17:08:43.009][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate k9xpCB7+
+[2026-08-17 17:08:43.011][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.011][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.014][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInAECIsAvailable
+[2026-08-17 17:08:43.014][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAECIsAvailable
+[2026-08-17 17:08:43.014][I 25480][controlled] output: false
+[2026-08-17 17:08:43.014][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInAGCIsAvailable
+[2026-08-17 17:08:43.014][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAGCIsAvailable
+[2026-08-17 17:08:43.014][I 25480][controlled] output: false
+[2026-08-17 17:08:43.014][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInNSIsAvailable
+[2026-08-17 17:08:43.014][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInNSIsAvailable
+[2026-08-17 17:08:43.014][I 25480][controlled] output: false
+[2026-08-17 17:08:43.019][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceGatheringChange state  : gathering
+[2026-08-17 17:08:43.019][I  6988][controlled] [session:1] [ice:1] peer connection exchanging candidate
+[2026-08-17 17:08:43.019][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 4 ec: 9013 
+[2026-08-17 17:08:43.019][I 21280][controlled] [session:1] connection state error_code 9013 
+[2026-08-17 17:08:43.019][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.019][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 2
+[2026-08-17 17:08:43.019][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate 8P0l+CaF
+[2026-08-17 17:08:43.019][I 37764][controlled] encoder capability :{"H264":[{"width":3840,"height":2160,"fps":-1,"chroma_sampling":1},{"width":3840,"height":2160,"fps":-1,"chroma_sampling":3}],"H265":[{"width":3840,"height":2160,"fps":-1,"chroma_sampling":1},{"width":3840,"height":2160,"fps":-1,"chroma_sampling":3}]}
+[2026-08-17 17:08:43.024][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceConnectionChange :checking
+[2026-08-17 17:08:43.025][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnStandardizedIceConnectionChange :checking
+[2026-08-17 17:08:43.025][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnConnectionChange :connecting
+[2026-08-17 17:08:43.025][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.1.1.6:55286
+[2026-08-17 17:08:43.026][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 1
+[2026-08-17 17:08:43.026][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:[240e:371:4b:f320:9031:f20f:65a5:6e20]:55287
+[2026-08-17 17:08:43.026][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:[240e:371:4b:x:x:x:x:x]  port:55287 url:stun:106.227.71.134:2480  error_code:701 error_ms:STUN server address is incompatible.
+[2026-08-17 17:08:43.026][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:[240e:371:4b:x:x:x:x:x]  port:55287 url:stun:117.40.32.19:2482  error_code:701 error_ms:STUN server address is incompatible.
+[2026-08-17 17:08:43.026][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:[240e:371:4b:x:x:x:x:x]  port:55287 url:stun:117.40.32.20:2480  error_code:701 error_ms:STUN server address is incompatible.
+[2026-08-17 17:08:43.026][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 2
+[2026-08-17 17:08:43.026][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.0.0.8:55288
+[2026-08-17 17:08:43.026][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 3
+[2026-08-17 17:08:43.026][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.1.0.6:55289
+[2026-08-17 17:08:43.026][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 4
+[2026-08-17 17:08:43.027][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.0.0.8:55290
+[2026-08-17 17:08:43.027][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 5
+[2026-08-17 17:08:43.038][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:stun address:106.106.106.106:39825
+[2026-08-17 17:08:43.038][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:stun address:106.106.106.106:39826
+[2026-08-17 17:08:43.038][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 6
+[2026-08-17 17:08:43.038][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 7
+[2026-08-17 17:08:43.053][I 37764][controlled] [session:1] start video capture track:0
+[2026-08-17 17:08:43.053][I 21280][controlled] [session:1] [ice:1] start video capture video track 0 WxH:0x0, fps:60, quality:5 max_scale_resolution : 3840x2160 custom_bitrate:15000000 cursor_blend:false hdr:false codec:2 chroma_sampling:1 capture_type:0 frame_quality:5 auto_highest_quality:-1 startup_quality:-1 permission_token:0x0
+[2026-08-17 17:08:43.053][I 21280][controlled] [session:1][ice:1]video source 0 is not binding any capture try to bind a new capture
+[2026-08-17 17:08:43.053][I 21280][controlled] [session:1] binding desktop capture screen_id:0 
+[2026-08-17 17:08:43.053][I 21280][controlled] [session:1] [ice:1] video_track_index:0 quality 5 SetBitRate fps=60 w*h=0*0 startup_match_quality=5 min_bps=500015 max_bps=15000000 start_bps=750015 max_probe_bps=0 adaptive_bitrate=true, platform_type=1
+[2026-08-17 17:08:43.053][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] video_sender_min_bps: 500015 active:true
+[2026-08-17 17:08:43.054][I 21280][controlled] new sink connected want 0x1cf24fda620 cursor_blend false fps 60 capture_target 0 frame_quality 4 codec 2 chroma_sampling 1 hdr false
+[2026-08-17 17:08:43.054][I 21280][controlled] [session:1] start desktop capture id 0 
+[2026-08-17 17:08:43.054][I 21280][controlled] SetProcessDpiAwarenessContext
+[2026-08-17 17:08:43.054][I 21280][controlled] [session:1][ice:1]video capture video track 0 capture type 0 source id 0  quality match :true request: 5 max_match_quality: 4  start_up_quality:4
+[2026-08-17 17:08:43.054][I 44284][controlled] streamer Desktop Frame Capture coroutine thread before running
+[2026-08-17 17:08:43.057][I 21280][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:43.057][I 44284][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:43.057][I 21280][controlled] NVIDIA GeForce RTX 2070 adapter index 0 device id 7952 adapterUID 89896 user mode driver version 32.0.15.6636
+[2026-08-17 17:08:43.057][I 44284][controlled] NVIDIA GeForce RTX 2070 adapter index 0 device id 7952 adapterUID 89896 user mode driver version 32.0.15.6636
+[2026-08-17 17:08:43.057][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 1 device id 16024 adapterUID 88787 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:43.057][I 44284][controlled] Intel(R) UHD Graphics 630 adapter index 1 device id 16024 adapterUID 88787 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:43.057][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 2 device id 16024 adapterUID 6451162120 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:43.058][I 44284][controlled] Intel(R) UHD Graphics 630 adapter index 2 device id 16024 adapterUID 6451162120 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:43.058][I 21280][controlled] Microsoft Basic Render Driver adapter index 3 device id 140 adapterUID 89859 user mode driver version 6.2.19041.5794
+[2026-08-17 17:08:43.058][I 21280][controlled] DXGI ERROR NOT FOUND when EnumAdapters 4
+[2026-08-17 17:08:43.058][I 21280][controlled] dxgi total 4 adapters 
+[2026-08-17 17:08:43.058][I 44284][controlled] Microsoft Basic Render Driver adapter index 3 device id 140 adapterUID 89859 user mode driver version 6.2.19041.5794
+[2026-08-17 17:08:43.058][I 44284][controlled] DXGI ERROR NOT FOUND when EnumAdapters 4
+[2026-08-17 17:08:43.058][I 44284][controlled] dxgi total 4 adapters 
+[2026-08-17 17:08:43.059][I 44284][controlled] Start to init D3D11Allocator with adapter, is_multi_thread=true
+[2026-08-17 17:08:43.062][E 21280][controlled] failed to EnumDisplayDevicesW 0 screen_id 17
+[2026-08-17 17:08:43.062][E 21280][controlled] [session:1] [ice:1] data channel 1 send data failed
+[2026-08-17 17:08:43.064][E 21280][controlled] [session:1] [ice:1] data channel 1 send data failed
+[2026-08-17 17:08:43.064][I 37764][controlled] [session:1] SendSignalData data size:188 
+[2026-08-17 17:08:43.064][I 21280][controlled] [session:1] ice:a36f1770fb474f1ea67f03d84f6a08fd send signal app data size:188
+[2026-08-17 17:08:43.064][I 21280][controlled] [session:1] forward settings event name:signal_app_data
+[2026-08-17 17:08:43.077][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.077][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.077][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.077][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.077][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.077][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 3
+[2026-08-17 17:08:43.077][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate jdYs6WTL
+[2026-08-17 17:08:43.077][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.077][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 4
+[2026-08-17 17:08:43.077][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate 6SxLppCE
+[2026-08-17 17:08:43.080][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:10.1.1.x  port:13833 url:turns:106.227.71.134:443?transport=tcp  error_code:701 error_ms:
+[2026-08-17 17:08:43.080][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:10.1.1.x  port:13834 url:turns:117.40.32.18:443?transport=tcp  error_code:701 error_ms:
+[2026-08-17 17:08:43.093][E 21280][controlled] [session:1] [ice:1] data channel 1 send data failed
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 5
+[2026-08-17 17:08:43.094][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate BMN9Fcj1
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 6
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate 0p5znS5/
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 7
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate A+iaYE5i
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 8
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate MIQ+WSv0
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 9
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate dcjiFj2d
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.094][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 10
+[2026-08-17 17:08:43.095][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate dDMpdNWl
+[2026-08-17 17:08:43.109][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:106.227.71.134:10495
+[2026-08-17 17:08:43.109][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 8
+[2026-08-17 17:08:43.109][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:117.40.32.20:36264
+[2026-08-17 17:08:43.109][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 9
+[2026-08-17 17:08:43.110][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.110][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.111][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.111][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 11
+[2026-08-17 17:08:43.111][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:106.227.71.134:20224
+[2026-08-17 17:08:43.111][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate JRvrhrYe
+[2026-08-17 17:08:43.111][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 10
+[2026-08-17 17:08:43.111][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:117.40.32.20:61215
+[2026-08-17 17:08:43.111][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 11
+[2026-08-17 17:08:43.113][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.113][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.113][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.113][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.113][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.113][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 12
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate HE4kPxlC
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 13
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate zKQFLnNf
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 14
+[2026-08-17 17:08:43.113][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate z0OgQcjR
+[2026-08-17 17:08:43.120][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:117.40.32.18:34812
+[2026-08-17 17:08:43.120][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 12
+[2026-08-17 17:08:43.122][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.122][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.122][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.122][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 15
+[2026-08-17 17:08:43.122][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate YWplmbze
+[2026-08-17 17:08:43.122][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:106.227.71.134:62788
+[2026-08-17 17:08:43.122][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 13
+[2026-08-17 17:08:43.124][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:117.40.32.18:48261
+[2026-08-17 17:08:43.124][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 14
+[2026-08-17 17:08:43.125][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:relay address:106.227.71.134:61324
+[2026-08-17 17:08:43.125][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 15
+[2026-08-17 17:08:43.126][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.126][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.126][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.126][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 16
+[2026-08-17 17:08:43.126][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate tKLKpNOI
+[2026-08-17 17:08:43.128][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.1.1.6:13844
+[2026-08-17 17:08:43.128][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 16
+[2026-08-17 17:08:43.129][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:[240e:371:4b:f320:9031:f20f:65a5:6e20]:13849
+[2026-08-17 17:08:43.129][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 17
+[2026-08-17 17:08:43.131][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.0.0.8:13850
+[2026-08-17 17:08:43.131][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 18
+[2026-08-17 17:08:43.132][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] new candidate from sdp_mid:0 sdp_mline_index:0 type:local address:10.1.0.6:13856
+[2026-08-17 17:08:43.132][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] generate new candidate current generate count 19
+[2026-08-17 17:08:43.136][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceSelectedCandidatePairChanged : candidate pair state changed local: Cand[:26854193:1:udp:1685921535:106.106.106.106:39825:stun:10.0.0.8:55288:HTgj:7VKJd7hzDNhgL84aisx9ZN8e:3:10:0], remote: Cand[:3065806552:1:udp:41820927:106.227.71.134:55418:relay:59.59.59.59:55426:CTR3:oHk2QbsdG7aDv2+9CQgkdiQG:3:0:0]
+[2026-08-17 17:08:43.136][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.136][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.136][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.136][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 17
+[2026-08-17 17:08:43.136][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate d8RQCz/V
+[2026-08-17 17:08:43.139][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnStandardizedIceConnectionChange :connected
+[2026-08-17 17:08:43.139][I  6988][controlled] [session:1] [ice:1] peer connection ice have been connected
+[2026-08-17 17:08:43.139][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 5 ec: 9009 
+[2026-08-17 17:08:43.139][I 21280][controlled] [session:1] connection state error_code 9009 
+[2026-08-17 17:08:43.161][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnConnectionChange :connected
+[2026-08-17 17:08:43.161][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection dtls already connected
+[2026-08-17 17:08:43.161][I  6988][controlled] [session:1] [ice:1] peer connection have been connected
+[2026-08-17 17:08:43.161][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 6 ec: 9021 
+[2026-08-17 17:08:43.161][I 21280][controlled] [session:1] connection state error_code 9021 
+[2026-08-17 17:08:43.161][I 21280][controlled] [session:1] insert signal connection header X-NRD-CONTROLLING:1
+[2026-08-17 17:08:43.161][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceConnectionChange :connected
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInAECIsAvailable
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAECIsAvailable
+[2026-08-17 17:08:43.163][I 25480][controlled] output: false
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInAGCIsAvailable
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInAGCIsAvailable
+[2026-08-17 17:08:43.163][I 25480][controlled] output: false
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceModuleImpl::BuiltInNSIsAvailable
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::BuiltInNSIsAvailable
+[2026-08-17 17:08:43.163][I 25480][controlled] output: false
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceModuleImpl::RecordingIsInitialized
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::RecordingIsInitialized
+[2026-08-17 17:08:43.163][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 37764][controlled] [session:1] start audio capture type 0
+[2026-08-17 17:08:43.165][I 21280][controlled] [session:1][ice:1] audio capture start 0 permission_token:0x0
+[2026-08-17 17:08:43.165][I 21280][controlled] same audio capture target and render target
+[2026-08-17 17:08:43.165][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] SetAudioSenderBitRate audio_sender_min_bps: 100000 open:true
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceModuleImpl::Recording
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceModuleImpl::InitRecording
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceModuleImpl::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceModuleImpl::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::RecordingIsInitialized
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceModuleImpl::StartRecording
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceModuleImpl::Recording
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StartRecording
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::StartRecording
+[2026-08-17 17:08:43.165][I 25480][controlled] streamer::CoreAudioBase::Init [Output]
+[2026-08-17 17:08:43.165][I 25480][controlled] unique device identifier: device_id=default,role=Console
+[2026-08-17 17:08:43.165][I 25480][controlled] Using IAudioClient2
+[2026-08-17 17:08:43.165][I 25480][controlled] CreateDeviceInternal: id=default, flow=Render, role=Console
+[2026-08-17 17:08:43.168][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.168][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.172][I 25480][controlled] supports_offload: 0
+[2026-08-17 17:08:43.172][I 25480][controlled] audio device mix_format: wFormatTag: WAVE_FORMAT_EXTENSIBLE (0xFFFE), nChannels: 2, nSamplesPerSec: 48000, nAvgBytesPerSec: 384000, nBlockAlign: 8, wBitsPerSample: 32, cbSize: 22 [+] wValidBitsPerSample: 32, dwChannelMask: FRONT_LEFT | FRONT_RIGHT (2), SubFormat: KSDATAFORMAT_SUBTYPE_IEEE_FLOAT
+[2026-08-17 17:08:43.174][I 25480][controlled] default_period: 10[ms] 
+[2026-08-17 17:08:43.174][I 25480][controlled] minimum_period: 3[ms] 
+[2026-08-17 17:08:43.174][I 25480][controlled] AudioParameters: sample_rate=48000, channels=2, frames_per_buffer=480, frames_per_10ms_buffer=480, bytes_per_frame=4, bytes_per_buffer=1920, bytes_per_10ms_buffer=1920, size_in_ms=10
+[2026-08-17 17:08:43.174][I 25480][controlled] audio device output num channel: 2
+[2026-08-17 17:08:43.174][I 25480][controlled] wFormatTag: WAVE_FORMAT_EXTENSIBLE (0xFFFE), nChannels: 2, nSamplesPerSec: 48000, nAvgBytesPerSec: 192000, nBlockAlign: 4, wBitsPerSample: 16, cbSize: 22 [+] wValidBitsPerSample: 16, dwChannelMask: FRONT_LEFT | FRONT_RIGHT (2), SubFormat: KSDATAFORMAT_SUBTYPE_PCM
+[2026-08-17 17:08:43.174][I 25480][controlled] check support format
+[2026-08-17 17:08:43.184][I 25480][controlled] input format: wFormatTag: WAVE_FORMAT_EXTENSIBLE (0xFFFE), nChannels: 2, nSamplesPerSec: 48000, nAvgBytesPerSec: 192000, nBlockAlign: 4, wBitsPerSample: 16, cbSize: 22 [+] wValidBitsPerSample: 16, dwChannelMask: FRONT_LEFT | FRONT_RIGHT (2), SubFormat: KSDATAFORMAT_SUBTYPE_PCM
+[2026-08-17 17:08:43.184][I 25480][controlled] The audio endpoint device supports the specified stream format
+[2026-08-17 17:08:43.184][I 25480][controlled] SharedModeInitialize: buffer_duration=0, auto_convert_pcm=false
+[2026-08-17 17:08:43.184][I 25480][controlled] The stream is initialized to be event driven
+[2026-08-17 17:08:43.184][I 25480][controlled] stream_flags: 0x60000
+[2026-08-17 17:08:43.190][I 25480][controlled] endpoint buffer size: 1056  [audio frames]
+[2026-08-17 17:08:43.190][I 25480][controlled] endpoint buffer size: 22  [ms]
+[2026-08-17 17:08:43.190][I 25480][controlled] bytes per audio frame: 4
+[2026-08-17 17:08:43.190][I 25480][controlled] endpoint buffer size: 4224 [bytes]
+[2026-08-17 17:08:43.190][I 25480][controlled] stream latency: 0[ms]
+[2026-08-17 17:08:43.191][I 25480][controlled] default_period: 10[ms] 
+[2026-08-17 17:08:43.191][I 25480][controlled] minimum_period: 3[ms] 
+[2026-08-17 17:08:43.191][I 25480][controlled] preferred_frames_per_buffer: 480
+[2026-08-17 17:08:43.191][I 25480][controlled] CreateAudioSessionControl
+[2026-08-17 17:08:43.193][I 25480][controlled] audio session state: Inactive
+[2026-08-17 17:08:43.193][I 25480][controlled] set audio capture session icon success
+[2026-08-17 17:08:43.193][I 25480][controlled] CreateCaptureClient
+[2026-08-17 17:08:43.193][I 25480][controlled] streamer::CoreAudioBase::Start [Output]
+[2026-08-17 17:08:43.193][I 25480][controlled] Started audio handle coroutine
+[2026-08-17 17:08:43.193][I 24888][controlled] streamer WasapiDesktopCapture coroutine thread before running
+[2026-08-17 17:08:43.193][E 24888][controlled] [Output] Wasapi Audio Handler starts...
+[2026-08-17 17:08:43.193][I 24888][controlled] ScopedMMCSSRegistration: Pro Audio
+[2026-08-17 17:08:43.193][I 24888][controlled] priority class: HIGH (128)
+[2026-08-17 17:08:43.193][I 24888][controlled] priority: INVALID (11)
+[2026-08-17 17:08:43.193][I 39392][controlled] streamer::CoreAudioBase::OnStateChanged[Output] new_state: Active
+[2026-08-17 17:08:43.194][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::Recording : 4
+[2026-08-17 17:08:43.194][I 25480][controlled] output: 0
+[2026-08-17 17:08:43.194][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.194][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 18
+[2026-08-17 17:08:43.194][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate iZQuQAdO
+[2026-08-17 17:08:43.194][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] receive file data channel 
+[2026-08-17 17:08:43.194][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] receive control data channel 
+[2026-08-17 17:08:43.194][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] receive text data channel 
+[2026-08-17 17:08:43.194][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] receive streamer data channel 
+[2026-08-17 17:08:43.194][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] receive binary data channel 
+[2026-08-17 17:08:43.194][I  6988][controlled] FILE_DATA_CHANNEL data channel state change : open
+[2026-08-17 17:08:43.196][I  6988][controlled] CONTROL_DATA_CHANNEL data channel state change : open
+[2026-08-17 17:08:43.196][I  6988][controlled] TEXT_DATA_CHANNEL data channel state change : open
+[2026-08-17 17:08:43.196][I  6988][controlled] STREAMER_DATA_CHANNEL data channel state change : open
+[2026-08-17 17:08:43.196][I  6988][controlled] BINARY_DATA_CHANNEL data channel state change : open
+[2026-08-17 17:08:43.202][I 24888][controlled] --- Input audio stream is alive ---
+[2026-08-17 17:08:43.202][W 24888][controlled] AUDCLNT_BUFFERFLAGS_DATA_DISCONTINUITY
+[2026-08-17 17:08:43.232][I 44284][controlled] Start to set multi thread on the device.
+[2026-08-17 17:08:43.232][I 44284][controlled] Active GPU has HAGS enabled
+[2026-08-17 17:08:43.232][I 44284][controlled] NVIDIA+HAGS=true, nv_realtime_hags config=not set
+[2026-08-17 17:08:43.232][I 44284][controlled] Using high GPU process scheduling priority
+[2026-08-17 17:08:43.232][I 44284][controlled] try to SetGPUThreadPriority 
+[2026-08-17 17:08:43.232][I 44284][controlled] try to SetMaximumFrameLatency 
+[2026-08-17 17:08:43.232][I 44284][controlled] Done initializing D3D11Allocator with adapter 89896
+[2026-08-17 17:08:43.232][I 44284][controlled] IDXGIOutput6 support check if hdr enable
+[2026-08-17 17:08:43.233][I 44284][controlled] IDXGIOutput6 not supported -2005270524 Ö¸¶¨µÄÉè±¸½Ó¿Ú»ò¹¦ÄÜ¼¶±ðÔÚ´ËÏµÍ³ÉÏ²»ÊÜÖ§³Ö¡£ try IDXGIOutput5 instead
+[2026-08-17 17:08:43.233][E 44284][controlled] IDXGIOutput5 not supported -7785fffc Ö¸¶¨µÄÉè±¸½Ó¿Ú»ò¹¦ÄÜ¼¶±ðÔÚ´ËÏµÍ³ÉÏ²»ÊÜÖ§³Ö¡£ use IDXGIOutput1 instead
+[2026-08-17 17:08:43.233][W 44284][controlled] Failed to duplicate output from IDXGIOutput: HRESULT: 0x887A0004, Message: Ö¸¶¨µÄÉè±¸½Ó¿Ú»ò¹¦ÄÜ¼¶±ðÔÚ´ËÏµÍ³ÉÏ²»ÊÜÖ§³Ö¡£
+[2026-08-17 17:08:43.233][W 44284][controlled] Failed to initialize DxgiDuplicator On \\.\DISPLAY1 screen_id 0
+[2026-08-17 17:08:43.245][I 44284][controlled] Deinitialize duplicators
+[2026-08-17 17:08:43.245][I 44284][controlled] Done Deinitialize dxgi capturer
+[2026-08-17 17:08:43.246][I 44284][controlled] [session:1] SetThreadExecutionState success
+[2026-08-17 17:08:43.247][I 44284][controlled] [session:1] DesktopScreenCapturer::WakeUp success
+[2026-08-17 17:08:43.247][I 44284][controlled] [session:1] video track 0 screen id 0 start capture display_fps=60 target_fps=60 timeout=17ms
+[2026-08-17 17:08:43.247][I 44284][controlled] gdi capture screen 0  desktop size: 1920x1080
+[2026-08-17 17:08:43.248][I 44284][controlled] current display orientation is 0
+[2026-08-17 17:08:43.250][I 44284][controlled] video codec changed 0 -> 2
+[2026-08-17 17:08:43.250][I 44284][controlled] frame config change hdr false -> false cursor false -> false frame_quality -1 -> 4 capture_target 0 -> 0 chroma_samping 0 -> 1 source_id -1 -> 0 frame_type 0 -> 1 watermark false -> false pixel_format 0 -> 0 hdr_meta false -> false
+[2026-08-17 17:08:43.250][I 44284][controlled] create video frame queue
+[2026-08-17 17:08:43.250][I 44284][controlled] init pixel scale frame cursor blend false hdr false max scale size 3840x2160
+[2026-08-17 17:08:43.250][I 44284][controlled] fps change from 0 -> 60
+[2026-08-17 17:08:43.250][I 44284][controlled] create video frame dropper moving_fps:60 (raw:60) still_fps:30
+[2026-08-17 17:08:43.250][E 44284][controlled] pixel frame size change 0x0 -> 1920x1080 or desktop dc change 0x0 -> 0xfffffffff40135fb
+[2026-08-17 17:08:43.291][E 44284][controlled] pixel frame size change 0x0 -> 1920x1080 or desktop dc change 0x0 -> 0xfffffffff40135fb
+[2026-08-17 17:08:43.291][I 40860][controlled] VideoEncoderFactory create video encoder H265 chroma:1 bit_depth:8
+[2026-08-17 17:08:43.291][I 40860][controlled] device 7952 adapter 89896 nvenc sdk11 H265 supported 
+[2026-08-17 17:08:43.291][I 40860][controlled] device 16024 adapter 88787 qsv H265 supported 
+[2026-08-17 17:08:43.291][I 40860][controlled] device 16024 adapter 6451162120 qsv H265 supported 
+[2026-08-17 17:08:43.291][I 40860][controlled] reinit encoder frame adapter id change 0 vendor Software chroma_sampling 1 bit_depth 8 input_format 7
+[2026-08-17 17:08:43.291][I 40860][controlled] try match 0 encoder
+[2026-08-17 17:08:43.291][I 40860][controlled] frame from adapter 0 can not find any match encoder chroma 1 bit 8
+[2026-08-17 17:08:43.291][I 40860][controlled] try cross adapter encoder
+[2026-08-17 17:08:43.291][I 40860][controlled] frame adapter 0 try to cross gpu encode
+[2026-08-17 17:08:43.291][I 40860][controlled] try init 89896 encoder for adapter 0 chroma 1 bit 8
+[2026-08-17 17:08:43.291][I 40860][controlled] encoder impl init codec:H265  max bitrate: 7125000, start bitrate: 1500000, min bitrate: 3000000 size :1920x1080 chroma format:1 bit_depth_minus8:0
+[2026-08-17 17:08:43.291][I 40860][controlled] nvenc v11: init D3D11 allocator with adapter id 89896
+[2026-08-17 17:08:43.291][I 40860][controlled] Start to init D3D11Allocator with adapter id 89896, is_multi_thread=false
+[2026-08-17 17:08:43.291][I 40860][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:43.291][I 40860][controlled] found NVIDIA GeForce RTX 2070 dx11 adapter with device id 7952, current index: 0 AdapterUID: 89896
+[2026-08-17 17:08:43.291][I 40860][controlled] Start to create d3d11 device context
+[2026-08-17 17:08:43.318][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:08:43.318][I  1608][controlled] [session:1] receive soac event
+[2026-08-17 17:08:43.318][I 21280][controlled] [session:1] receive soac event 
+[2026-08-17 17:08:43.318][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  receive new candidate current candidate count 19
+[2026-08-17 17:08:43.318][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770]  add ice candidate P6f4oi+n
+[2026-08-17 17:08:43.403][I 40860][controlled] try to SetGPUThreadPriority 
+[2026-08-17 17:08:43.403][I 40860][controlled] Done initializing D3D11Allocator with adapter id 89896
+[2026-08-17 17:08:43.403][I 40860][controlled] init rgba to nv12 shader
+[2026-08-17 17:08:43.407][I 40860][controlled] nvenc is configured with h265 nalu non interleaved
+[2026-08-17 17:08:43.439][I 40860][controlled] nvidia version 11 nvenc encoder create success,support async encode true average bitrate :1500000 max bitrate:1500000 fps:60 vbv:125000 input_format:7 chroma_sampling:1 bit_depth:8
+[2026-08-17 17:08:43.439][I 40860][controlled] NVIDIA NVENC video encoder init success encode format 7 adapter id 89896 source adapter id 0
+[2026-08-17 17:08:43.439][I 40860][controlled] nvenc reconfigure bitrate target bps:6177500, max bps: 7413544,set fps: 60, input fps: 200 ,round_fps :60,vbv :514791
+[2026-08-17 17:08:43.439][I 40860][controlled] init encoder success NVIDIA NVENC index 0
+[2026-08-17 17:08:43.439][I 40860][controlled] video encoder fallback cross gpu success change encoder to 89896 for frame from adapter 0 chroma 1 bit 8
+[2026-08-17 17:08:43.439][I 40860][controlled] force idr frame encode
+[2026-08-17 17:08:43.439][I 40860][controlled] encoder frame quality -1 -> 4
+[2026-08-17 17:08:43.439][I 40860][controlled] nvenc reconfigure bitrate target bps:6177500, max bps: 7413544,set fps: 60, input fps: 200 ,round_fps :60,vbv :514791
+[2026-08-17 17:08:43.439][I 40860][controlled] key frame request
+[2026-08-17 17:08:43.446][I 40860][controlled] nvenc reconfigure bitrate target bps:500000, max bps: 500000,set fps: 60, input fps: 200 ,round_fps :60,vbv :41666
+[2026-08-17 17:08:43.447][I 40860][controlled] encode frame is already encoded
+[2026-08-17 17:08:43.447][E 40860][controlled] current video frame is not valid skip this frame 4
+[2026-08-17 17:08:43.447][I 40860][controlled] nvenc reconfigure bitrate target bps:500000, max bps: 500000,set fps: 60, input fps: 13 ,round_fps :30,vbv :83333
+[2026-08-17 17:08:43.495][I 40860][controlled] nvenc reconfigure bitrate target bps:3705833, max bps: 4447369,set fps: 60, input fps: 15 ,round_fps :30,vbv :617638
+[2026-08-17 17:08:43.773][I 40860][controlled] nvenc reconfigure bitrate target bps:3700833, max bps: 4441797,set fps: 60, input fps: 23 ,round_fps :30,vbv :616805
+[2026-08-17 17:08:43.812][I 37764][controlled] [session:1] start video capture track:0
+[2026-08-17 17:08:43.812][I 21280][controlled] [session:1] [ice:1] start video capture video track 0 WxH:1920x1080, fps:60, quality:5 max_scale_resolution : 3840x2160 custom_bitrate:15000000 cursor_blend:false hdr:false codec:2 chroma_sampling:1 capture_type:0 frame_quality:5 auto_highest_quality:-1 startup_quality:-1 permission_token:0x0
+[2026-08-17 17:08:43.812][I 21280][controlled] [session:1] [ice:1] video_track_index:0 quality 5 SetBitRate fps=60 w*h=1920*1080 startup_match_quality=5 min_bps=500015 max_bps=15000000 start_bps=750015 max_probe_bps=0 adaptive_bitrate=true, platform_type=1
+[2026-08-17 17:08:43.812][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] video_sender_min_bps: 500015 active:true
+[2026-08-17 17:08:43.813][I 21280][controlled] new sink connected want 0x1cf24fda620 cursor_blend false fps 60 capture_target 0 frame_quality 4 codec 2 chroma_sampling 1 hdr false
+[2026-08-17 17:08:43.815][E 21280][controlled] [session:1] capturer is running 
+[2026-08-17 17:08:43.815][I 21280][controlled] [session:1][ice:1]video capture video track 0 capture type 0 source id 0  quality match :true request: 5 max_match_quality: 4  start_up_quality:4
+[2026-08-17 17:08:43.816][I 21280][controlled] support EnumAdapterByGpuPreference
+[2026-08-17 17:08:43.816][I 21280][controlled] NVIDIA GeForce RTX 2070 adapter index 0 device id 7952 adapterUID 89896 user mode driver version 32.0.15.6636
+[2026-08-17 17:08:43.816][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 1 device id 16024 adapterUID 88787 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:43.817][I 21280][controlled] Intel(R) UHD Graphics 630 adapter index 2 device id 16024 adapterUID 6451162120 user mode driver version 31.0.101.2135
+[2026-08-17 17:08:43.817][I 21280][controlled] Microsoft Basic Render Driver adapter index 3 device id 140 adapterUID 89859 user mode driver version 6.2.19041.5794
+[2026-08-17 17:08:43.817][I 21280][controlled] DXGI ERROR NOT FOUND when EnumAdapters 4
+[2026-08-17 17:08:43.817][I 21280][controlled] dxgi total 4 adapters 
+[2026-08-17 17:08:43.819][E 21280][controlled] failed to EnumDisplayDevicesW 0 screen_id 17
+[2026-08-17 17:08:43.956][I 21280][controlled] [session:1] [ice:1]  first frame sender_media_status rtp_timestamp=1038888662 std_time_diff=16249
+[2026-08-17 17:08:43.956][I 21280][controlled] [session:1][ice:1] sender media info change {"ice_id":"a36f1770fb474f1ea67f03d84f6a08fd","capture_impl":"GDI","encoder_impl":"NVIDIA NVENC","video_track_index":0,"sender_media_infos":[{"capture_impl":"GDI","encoder_impl":"NVIDIA NVENC","video_track_index":0}]}
+[2026-08-17 17:08:43.956][I 21280][controlled] [session:1] forward settings event name:sender_para_info event:{"ice_id":"a36f1770fb474f1ea67f03d84f6a08fd","capture_impl":"GDI","encoder_impl":"NVIDIA NVENC","video_track_index":0,"sender_media_infos":[{"capture_impl":"GDI","encoder_impl":"NVIDIA NVENC","video_track_index":0}]}
+[2026-08-17 17:08:44.854][I 40860][controlled] nvenc reconfigure bitrate target bps:2927548, max bps: 4587300,set fps: 60, input fps: 28 ,round_fps :30,vbv :487924
+[2026-08-17 17:08:45.553][I 40860][controlled] nvenc reconfigure bitrate target bps:827176, max bps: 1159419,set fps: 60, input fps: 30 ,round_fps :30,vbv :137862
+[2026-08-17 17:08:47.077][I 40860][controlled] nvenc reconfigure bitrate target bps:676902, max bps: 688289,set fps: 60, input fps: 30 ,round_fps :30,vbv :112817
+[2026-08-17 17:08:48.893][I 40860][controlled] nvenc reconfigure bitrate target bps:785000, max bps: 785992,set fps: 60, input fps: 30 ,round_fps :30,vbv :130833
+[2026-08-17 17:08:49.427][I 40860][controlled] nvenc reconfigure bitrate target bps:1666000, max bps: 1666420,set fps: 60, input fps: 30 ,round_fps :30,vbv :277666
+[2026-08-17 17:08:49.493][I 40860][controlled] nvenc reconfigure bitrate target bps:3425000, max bps: 3425607,set fps: 60, input fps: 30 ,round_fps :30,vbv :570833
+[2026-08-17 17:08:49.528][I 40860][controlled] nvenc reconfigure bitrate target bps:3972000, max bps: 3972351,set fps: 60, input fps: 30 ,round_fps :30,vbv :662000
+[2026-08-17 17:08:50.375][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceSelectedCandidatePairChanged : unknown local: Cand[:26854193:1:udp:1685921535:106.106.106.106:39825:stun:10.0.0.8:55288:HTgj:7VKJd7hzDNhgL84aisx9ZN8e:3:10:0], remote: Cand[:1558801708:1:udp:1853759231:59.59.59.59:55548:prflx::0:CTR3:oHk2QbsdG7aDv2+9CQgkdiQG:3:0:0]
+[2026-08-17 17:08:50.375][I 40860][controlled] nvenc reconfigure bitrate target bps:5180000, max bps: 5180572,set fps: 60, input fps: 30 ,round_fps :30,vbv :863333
+[2026-08-17 17:08:50.377][I 40860][controlled] nvenc reconfigure bitrate target bps:500000, max bps: 500000,set fps: 60, input fps: 30 ,round_fps :30,vbv :83333
+[2026-08-17 17:08:50.381][I 40860][controlled] key frame request
+[2026-08-17 17:08:52.983][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] common_monitor:{net_type:[ruu:0-6,pu:7-9],recv_mbps:[0.07,0.11,0.01,0.08,0.01,0.09,0.10,0.01,0.02,0.09],send_mbps:[1.62,2.01,1.01,0.31,0.22,0.43,2.17,1.05,0.85,0.78],cpu_cnt:6,proc_cpu:[16.8,5.2,4.4,5.7,3.6,5.7,3.9,4.9,4.2,6.2],sys_cpu:[41.3,25.0,24.5,44.9,18.2,23.4,20.8,20.5,21.4,35.7]}
+[2026-08-17 17:08:52.983][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] dc_monitor:{send_kbit:[5.2,0:1-7,8.6],recv_kbit:[46.4,0,39.3,0,43.4,49.0,0,3.6,42.9]}
+[2026-08-17 17:08:52.983][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.frame:{captured:[20,29,30,29,30,30,30,29,30,28],encoded:[16,29,29,30,30,30,30,29,30,28],send:[16,29,29,30,30,30,30,29,30,28],encoded_k:[1,0:1-6,1,0:8-9]}
+[2026-08-17 17:08:52.983][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.rate:{bwe_mbps:[5.50,5.50,1.55,1.58,1.58,1.58,6.51,0.52,0.57,0.61],send_mbps:[2.91,1.85,0.88,0.16,0.10,0.27,2.21,0.99,0.72,0.66],media_mbps:[2.25,1.60,0.72,0.06,0.03,0.14,1.43,0.68,0.52,0.48],fec_mbps:[0.31,0.17,0.12,0.08,0.05,0.12,0.24,0.21,0.16,0.13],nack_mbps:[0:0-6,0.03,0:8-9],retrans_lim_mbps:[0:0-9],padding_mbps:[0.24,0,0,0,0,0,0.47,0,0,0]}
+[2026-08-17 17:08:52.983][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.net:{rtt:[86,6,13,13,10,9,9,7,42,5],loss:[0:0-9],recv_key_req:[0:0-9],recv_nack_req:[0:0-6,1,0:8-9],delay(all/enc/pacer):[36/7/8,6/5/1,5/5/0,8/8/0,11/10/0,11/11/0,11/11/0,12/11/1,11/11/0,11/11/0]}
+[2026-08-17 17:08:52.983][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.detect:{lp_active_ms:[0:0-9],lp_detected_ms:[0:0-9],lp_r_current:[0:0-9],burst_hit_active_ms:[0:0-9],burst_grp_total:[1,6,8,0:3-6,8,0:8-9],burst_hit_corr:[0:0-9],aimd_max_burst_kb:[61:0-9],burst_cred_cap_count:[1,5,6,0:3-6,3,0:8-9],burst_cred_cap_win_avg:[59.41,79.47,71.14,71.14,0:4-6,64.37,0:8-9],flush_pacer_cnt:[86,65,66,0:3-4,1,3,116,86,85],burst_max_spread:[6,3,5,5,0:4-6,3,0:8-9],burst_max_kbytes:[50,14,27,27,0:4-6,24,0:8-9],burst_max_send_span:[2,1,1,1,0:4-6,1,0:8-9]}
+[2026-08-17 17:08:55.008][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] 12s countdown peer connection state is connected
+[2026-08-17 17:09:02.705][I 40860][controlled] nvenc reconfigure bitrate target bps:699000, max bps: 699233,set fps: 60, input fps: 30 ,round_fps :30,vbv :116500
+[2026-08-17 17:09:02.749][I 40860][controlled] nvenc reconfigure bitrate target bps:1458000, max bps: 1458018,set fps: 60, input fps: 29 ,round_fps :30,vbv :243000
+[2026-08-17 17:09:02.806][I 40860][controlled] nvenc reconfigure bitrate target bps:3163000, max bps: 3163819,set fps: 60, input fps: 30 ,round_fps :30,vbv :527166
+[2026-08-17 17:09:02.850][I 40860][controlled] nvenc reconfigure bitrate target bps:3852000, max bps: 3852731,set fps: 60, input fps: 30 ,round_fps :30,vbv :642000
+[2026-08-17 17:09:03.004][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] common_monitor:{net_type:[pu:0-9],recv_mbps:[0.01,0.01,0.05,0.10,0.05,0.01,0.01,0.01,0.01,0.01],send_mbps:[0.82,0.81,0.72,0.37,0.39,0.25,0.21,0.24,0.23,1.06],cpu_cnt:6,proc_cpu:[5.5,3.4,3.6,4.9,4.4,3.1,4.2,4.9,3.9,3.1],sys_cpu:[39.6,17.4,21.6,27.6,36.9,14.8,24.0,35.7,19.5,20.3]}
+[2026-08-17 17:09:03.004][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] dc_monitor:{send_kbit:[0.5,0:1-3,4.6,0:5-9],recv_kbit:[0.8,0,10.2,45.4,25.2,0:5-9]}
+[2026-08-17 17:09:03.004][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.frame:{captured:[31,30,30,30,30,30,30,30,30,30],encoded:[30,31,30,30,30,30,30,30,29,30],send:[30,31,30,30,30,30,30,30,29,30],encoded_k:[0:0-9]}
+[2026-08-17 17:09:03.004][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.rate:{bwe_mbps:[0.66,0.71,0.77,0.81,0.81,0.81,0.81,0.81,0.81,5.50],send_mbps:[0.70,0.68,0.59,0.20,0.24,0.13,0.08,0.11,0.11,1.53],media_mbps:[0.54,0.51,0.42,0.09,0.13,0.08,0.04,0.04,0.04,0.53],fec_mbps:[0.13,0.15,0.17,0.09,0.10,0.04,0.03,0.06,0.06,0.10],nack_mbps:[0:0-9],retrans_lim_mbps:[0:0-9],padding_mbps:[0,0,0,0,0,0,0,0,0,0.87]}
+[2026-08-17 17:09:03.004][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.net:{rtt:[5,8,6,5,5,68,7,5,5,42],loss:[0:0-9],recv_key_req:[0:0-9],recv_nack_req:[0:0-9],delay(all/enc/pacer):[12/11/0,12/11/0,12/11/1,11/11/0,11/11/0,11/11/0,12/11/0,12/11/0,12/11/0,12/11/0]}
+[2026-08-17 17:09:03.004][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.detect:{lp_active_ms:[0:0-9],lp_detected_ms:[0:0-9],lp_r_current:[0:0-9],burst_hit_active_ms:[0:0-9],burst_grp_total:[1,0:1-9],burst_hit_corr:[0:0-9],aimd_max_burst_kb:[61:0-9],burst_cred_cap_count:[1,0:1-9],burst_cred_cap_win_avg:[35.90,0:1-9],flush_pacer_cnt:[80,73,66,14,0,16,0:6-8,7],burst_max_spread:[6,0:1-9],burst_max_kbytes:[26,0:1-9],burst_max_send_span:[1,0:1-9]}
+[2026-08-17 17:09:03.640][I 40860][controlled] nvenc reconfigure bitrate target bps:4542000, max bps: 4542228,set fps: 60, input fps: 30 ,round_fps :30,vbv :757000
+[2026-08-17 17:09:04.134][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:10.1.0.x  port:13837 url:turns:106.227.71.134:443?transport=tcp  error_code:701 error_ms:
+[2026-08-17 17:09:04.165][E  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceCandidateError address:10.1.0.x  port:13838 url:turns:117.40.32.18:443?transport=tcp  error_code:701 error_ms:
+[2026-08-17 17:09:04.911][I 40860][controlled] nvenc reconfigure bitrate target bps:3730000, max bps: 3730714,set fps: 60, input fps: 30 ,round_fps :30,vbv :621666
+[2026-08-17 17:09:09.240][I 21280][controlled] [session:1] signal connection refresh reconnect key
+[2026-08-17 17:09:09.261][I  1608][controlled] [session:1] Received Message type (ACK)
+[2026-08-17 17:09:09.261][I 21280][controlled] [session:1] refresh reconnect key success
+[2026-08-17 17:09:13.025][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] common_monitor:{net_type:[pu:0-9],recv_mbps:[0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01],send_mbps:[1.67,0.92,0.64,0.62,0.78,0.63,0.63,0.64,0.64,0.77],cpu_cnt:6,proc_cpu:[4.2,2.9,3.9,3.4,3.9,4.2,2.6,4.2,3.1,4.9],sys_cpu:[26.8,16.7,21.5,20.1,19.5,18.2,19.3,18.8,16.9,22.6]}
+[2026-08-17 17:09:13.025][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] dc_monitor:{send_kbit:[0:0-5,0.2,0:7-9],recv_kbit:[1.4,0:1-5,0.3,0:7-9]}
+[2026-08-17 17:09:13.025][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.frame:{captured:[30,30,30,29,31,30,30,30,29,30],encoded:[30,31,30,29,30,30,30,30,30,30],send:[30,31,30,29,30,30,30,30,30,30],encoded_k:[0:0-9]}
+[2026-08-17 17:09:13.025][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.rate:{bwe_mbps:[5.50,5.50,5.50,5.50,5.50,5.50,5.50,5.50,5.50,5.50],send_mbps:[1.54,0.77,0.52,0.51,1.30,0.51,0.51,0.51,0.51,1.25],media_mbps:[1.24,0.54,0.31,0.30,0.31,0.31,0.31,0.31,0.31,0.31],fec_mbps:[0.18,0.20,0.18,0.18,0.18,0.18,0.18,0.18,0.18,0.15],nack_mbps:[0:0-9],retrans_lim_mbps:[0:0-9],padding_mbps:[0,0,0,0,0.79,0,0,0,0,0.77]}
+[2026-08-17 17:09:13.025][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.net:{rtt:[4,6,5,5,5,9,6,6,5,49],loss:[0:0-9],recv_key_req:[0:0-9],recv_nack_req:[0:0-9],delay(all/enc/pacer):[12/11/0,11/11/0,11/11/0,11/11/0,12/11/0,12/11/0,11/11/0,11/11/0,11/11/0,11/11/0]}
+[2026-08-17 17:09:13.025][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.detect:{lp_active_ms:[0:0-9],lp_detected_ms:[0:0-9],lp_r_current:[0:0-9],burst_hit_active_ms:[0:0-9],burst_grp_total:[3,3,0:2-9],burst_hit_corr:[0:0-9],aimd_max_burst_kb:[61:0-9],burst_cred_cap_count:[2,2,0:2-9],burst_cred_cap_win_avg:[106.21,0:1-9],flush_pacer_cnt:[29,37,0:2-9],burst_max_spread:[1,0:1-9],burst_max_kbytes:[15,0:1-9],burst_max_send_span:[1,0:1-9]}
+[2026-08-17 17:09:13.061][I 21280][controlled] [session:1] [ice:1] connection_period_stats_event received data success
+[2026-08-17 17:09:14.027][I 21280][controlled] [session:1] [ice:1] system memory updated: total: 32606 MB, used: 18484 MB, available: 14121 MB, usage_percentage: 56%
+[2026-08-17 17:09:14.028][I 21280][controlled] [session:1] [ice:1] GPU[0]: NVIDIA GeForce RTX 2070 - dedicated: 16 MB used / 8006 MB total
+[2026-08-17 17:09:14.028][I 21280][controlled] [session:1] [ice:1] GPU[1]: Intel(R) UHD Graphics 630 - dedicated: 0 MB used / 128 MB total
+[2026-08-17 17:09:14.028][I 21280][controlled] [session:1] [ice:1] GPU[2]: Intel(R) UHD Graphics 630 - dedicated: 0 MB used / 128 MB total
+[2026-08-17 17:09:14.028][I 21280][controlled] [session:1] [ice:1] GPU[3]: Microsoft Basic Render Driver - dedicated: 0 MB used / 0 MB total
+[2026-08-17 17:09:14.028][I 21280][controlled] [session:1] [ice:1] collected GPU memory info for 4 adapters
+[2026-08-17 17:09:21.554][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:09:21.554][I  1608][controlled] [session:1] receive released event
+[2026-08-17 17:09:21.554][I  1608][controlled] [session:1] event released trace id 00000000000000002058bd22d29ed137:88be08a664866e09:88be08a664866e09:01
+[2026-08-17 17:09:21.554][I 21280][controlled] [session:1] receive released event 
+[2026-08-17 17:09:21.554][I 21280][controlled] [session:1] [i:a36f1770] release control
+[2026-08-17 17:09:21.554][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] start disconnect ice connection
+[2026-08-17 17:09:21.554][I 21280][controlled] [session:1] [ice:1] [i:a36f1770] stop audio/video capture when peer connection close
+[2026-08-17 17:09:21.554][I 21280][controlled] [session:1][ice:1] stop audio capture
+[2026-08-17 17:09:21.554][I 25480][controlled] streamer::AudioDeviceModuleImpl::StopRecording
+[2026-08-17 17:09:21.554][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StopRecording
+[2026-08-17 17:09:21.554][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::StopRecording
+[2026-08-17 17:09:21.554][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::Recording : 4
+[2026-08-17 17:09:21.554][I 25480][controlled] streamer::CoreAudioBase::Stop [Output]
+[2026-08-17 17:09:21.554][I 25480][controlled] total activity time: 38360
+[2026-08-17 17:09:21.554][I 39392][controlled] streamer::CoreAudioBase::OnStateChanged[Output] new_state: Inactive
+[2026-08-17 17:09:21.555][E 25480][controlled] streamer::CoreAudioBase::StopAudioHandler
+[2026-08-17 17:09:21.555][I 25480][controlled] audio handle coroutine Finalize...
+[2026-08-17 17:09:21.555][I 25480][controlled] signal audio sample event
+[2026-08-17 17:09:21.555][I 25480][controlled] audio handle coroutine wait...
+[2026-08-17 17:09:21.555][I 24888][controlled] audio samples wait finished, ec: ²Ù×÷³É¹¦Íê³É¡£, event_open: true, thread_running: false
+[2026-08-17 17:09:21.555][E 24888][controlled] [Output] Wasapi Audio Handler stops
+[2026-08-17 17:09:21.555][I 24888][controlled] ~ScopedMMCSSRegistration 
+[2026-08-17 17:09:21.555][I 25480][controlled] streamer WasapiDesktopCapture coroutine stop running
+[2026-08-17 17:09:21.555][I 25480][controlled] io context stop :0
+[2026-08-17 17:09:21.555][I 24888][controlled] streamer WasapiDesktopCapture coroutine thread  after running : 0 ²Ù×÷³É¹¦Íê³É¡£
+[2026-08-17 17:09:21.555][I 25480][controlled] worker thread WasapiDesktopCapture exit
+[2026-08-17 17:09:21.555][I 25480][controlled] streamer WasapiDesktopCapture coroutine stopped
+[2026-08-17 17:09:21.555][I 25480][controlled] close audio sample event
+[2026-08-17 17:09:21.555][I 25480][controlled] audio session state: Inactive
+[2026-08-17 17:09:21.555][E 25480][controlled] streamer::CoreAudioBase::ReleaseCOMObjects
+[2026-08-17 17:09:21.556][E 25480][controlled] streamer::CoreAudioBase::ReleaseCOMObjects
+[2026-08-17 17:09:21.556][I 25480][controlled] streamer::capture::audio::DesktopAudioCapturer::Recording : 0
+[2026-08-17 17:09:21.556][I 25480][controlled] output: 0
+[2026-08-17 17:09:21.556][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] SetAudioSenderBitRate audio_sender_min_bps: 100000 open:false
+[2026-08-17 17:09:21.556][I 25480][controlled] streamer::AudioDeviceModuleImpl::StopRecording
+[2026-08-17 17:09:21.556][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::StopRecording
+[2026-08-17 17:09:21.556][I 25480][controlled] output: 0
+[2026-08-17 17:09:21.557][I 21280][controlled] [session:1][ice:1] stop video capture 0
+[2026-08-17 17:09:21.557][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:09:21.557][I  1608][controlled] [session:1] receive left event
+[2026-08-17 17:09:21.561][I 40860][controlled] nvenc reconfigure bitrate target bps:500000, max bps: 500000,set fps: 60, input fps: 29 ,round_fps :30,vbv :83333
+[2026-08-17 17:09:21.572][I  6988][controlled] CONTROL_DATA_CHANNEL data channel state change : closing
+[2026-08-17 17:09:21.572][I  6988][controlled] CONTROL_DATA_CHANNEL data channel state change : closed
+[2026-08-17 17:09:21.572][I  6988][controlled] TEXT_DATA_CHANNEL data channel state change : closing
+[2026-08-17 17:09:21.572][I  6988][controlled] TEXT_DATA_CHANNEL data channel state change : closed
+[2026-08-17 17:09:21.572][I  6988][controlled] STREAMER_DATA_CHANNEL data channel state change : closing
+[2026-08-17 17:09:21.572][I  6988][controlled] STREAMER_DATA_CHANNEL data channel state change : closed
+[2026-08-17 17:09:21.572][I  6988][controlled] BINARY_DATA_CHANNEL data channel state change : closing
+[2026-08-17 17:09:21.572][I  6988][controlled] BINARY_DATA_CHANNEL data channel state change : closed
+[2026-08-17 17:09:21.572][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceConnectionChange :disconnected
+[2026-08-17 17:09:21.572][I  6988][controlled] FILE_DATA_CHANNEL data channel state change : closing
+[2026-08-17 17:09:21.572][I  6988][controlled] FILE_DATA_CHANNEL data channel state change : closed
+[2026-08-17 17:09:21.579][I 44284][controlled] [session:1] video track 0 screen id 0 frame capture loop ended
+[2026-08-17 17:09:21.579][I 21280][controlled] streamer Desktop Frame Capture coroutine stop running
+[2026-08-17 17:09:21.579][I 21280][controlled] io context stop :0
+[2026-08-17 17:09:21.579][I 44284][controlled] streamer Desktop Frame Capture coroutine thread  after running : 0 ²Ù×÷³É¹¦Íê³É¡£
+[2026-08-17 17:09:21.579][I 21280][controlled] worker thread Desktop Frame Capture exit
+[2026-08-17 17:09:21.579][I 21280][controlled] streamer Desktop Frame Capture coroutine stopped
+[2026-08-17 17:09:21.579][I 21280][controlled] Deinitialize duplicators
+[2026-08-17 17:09:21.579][I 21280][controlled] Done Deinitialize dxgi capturer
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] desktop capture stopped
+[2026-08-17 17:09:21.580][I 21280][controlled] remove sink 0x1cf24fda620
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] video_sender_min_bps: 0 active:false
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1][ice:1] video track index 0 StopVideoCapture
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [i:a36f1770] report ice connection stats when peer connection close
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] common_monitor:{net_type:[pu:0-7],recv_mbps:[0.06,0.01,0.01,0.01,0.01,0.01,0.01,0.01],send_mbps:[0.81,0.59,0.64,0.65,0.78,0.61,0.61,0.64],cpu_cnt:6,proc_cpu:[3.9,3.4,4.4,3.9,3.6,4.2,3.1,3.9],sys_cpu:[34.6,31.5,26.0,20.6,20.8,19.3,15.9,23.3]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] dc_monitor:{send_kbit:[0:0-7],recv_kbit:[49.1,0:1-7]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.frame:{captured:[30,27,30,30,30,30,30,29],encoded:[30,27,30,30,30,29,30,30],send:[30,27,30,30,30,29,30,30],encoded_k:[0:0-7]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.rate:{bwe_mbps:[5.50,5.50,5.50,5.50,5.50,5.50,5.50,5.50],send_mbps:[0.68,0.47,0.52,0.53,1.18,0.50,0.48,0.52],media_mbps:[0.49,0.28,0.32,0.32,0.32,0.31,0.31,0.30],fec_mbps:[0.16,0.16,0.18,0.19,0.18,0.16,0.14,0.18],nack_mbps:[0:0-7],retrans_lim_mbps:[0:0-7],padding_mbps:[0,0,0,0,0.66,0,0,0]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.net:{rtt:[6,8,4,6,6,62,62,6],loss:[0:0-7],recv_key_req:[0:0-7],recv_nack_req:[0:0-7],delay(all/enc/pacer):[11/11/0,11/11/0,11/11/0,11/11/0,11/11/0,11/11/0,12/11/0,11/11/0]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] [vid:0][ssrc:2181675] v_mon.detect:{lp_active_ms:[0:0-7],lp_detected_ms:[0:0-7],lp_r_current:[0:0-7],burst_hit_active_ms:[0:0-7],burst_grp_total:[0:0-7],burst_hit_corr:[0:0-7],aimd_max_burst_kb:[61:0-7],burst_cred_cap_count:[0:0-7],burst_cred_cap_win_avg:[0:0-7],flush_pacer_cnt:[0:0-7],burst_max_spread:[0:0-7],burst_max_kbytes:[0:0-7],burst_max_send_span:[0:0-7]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [i:a36f1770] collect media outbound stats
+[2026-08-17 17:09:21.580][I 21280][controlled] video connect ICE timing create_pc=4, ice_start=4, ice_offer=51, ice_set_offer=73, ice_answer=73 , ice_set_ans=78, ice_connected=231
+[2026-08-17 17:09:21.580][I 21280][controlled] video connect sender frame start_capture=124 ,capture=320, capture_broadcast=361, encode_start=509, encode_finish=516, packetization=516, pacer_exit=524 rtp_stamp=1038888662 frame_size=0
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [i:a36f1770] report json {"stats_index":38,"video_track_index":0,"codec":"H265","width":1920,"height":1080,"band_width":653092.3584112588,"average_delay":14.631578947368421,"max_delay":86.0,"packet_loss_rate":0.0,"chroma_sampling":1,"capture_impl":"GDI","bit_depth":8,"hdr_enable":0,"media_streams":[{"video_track_index":0,"codec":"H265","width":1920,"height":1080,"band_width":653092.3584112588,"average_delay":14.631578947368421,"max_delay":86.0,"packet_loss_rate":0.0,"chroma_sampling":1,"capture_impl":"GDI","bit_depth":8,"hdr_enable":0}],"fast_bitrate":0,"general_bitrate":0,"hd_bitrate":0,"bluray_bitrate":0,"controller_platform":1,"controlled_platform":1,"forced_relay":0,"auto_switch_network":1,"relay_ins_type":2,"publisher_country":"ä¸­å›½","publisher_province":"æ±Ÿè¥¿çœ","publisher_city":"å—æ˜Œå¸‚","publisher_isp":"ç”µä¿¡","publisher_relay_isp":"ç”µä¿¡","subscriber_country":"ä¸­å›½","subscriber_province":"æ±Ÿè¥¿çœ","subscriber_city":"å—æ˜Œå¸‚","subscriber_isp":"ç”µä¿¡","subscriber_relay_isp":"ç”µä¿¡","streamer_version":"V4.4.4","webrtc_version":"5405.0.177","setting_width":1920,"setting_height":1080,"setting_fps":60,"max_bitrate_limit":0,"frame_quality":5,"auto_frame_quality":-1,"capture_type":0,"render_mode":0,"screen_id":0,"screen_source":0,"max_scale_width":3840,"max_scale_height":2160,"system_version":"Windows 10 64-bit","device_platform":"windows","graphic_card_1":"nvidia geforce rtx 2070","graphic_card_2":"intel(r) uhd graphics 630","graphic_driver_1":"32.0.15.6636","graphic_driver_2":"31.0.101.2135","graphic_date_1":"20241203000000.000000-000","graphic_date_2":"20250306000000.000000-000","cpu_info":"Intel(R) Core(TM) i5-9400 CPU @ 2.90GHz","hags_status":2,"support_capture":"","support_codec":"110000110000","ice_connecting_time":227,"ice_streaming_time":38420,"role":1,"need_to_p2p_punch":1,"local_nat_type":1,"remote_nat_type":1,"p2p_establish_time":7441,"punch_stopped_by_firewall":0,"is_lan_connection":0,"network_switched_type":0,"attempted_switch_cnt":0,"success_switched_cnt":0,"pre_manual_switch_network_report_type":0,"manual_switch_relay_enabled":0,"attempted_manual_switch_cnt":0,"is_capturing_performance":0,"connection_ice_id":"a36f1770fb474f1ea67f03d84f6a08fd","remote_client_id":"aecgvatc2ybblne5","ice_full_punch":1,"app_control_id":"6e4e5571-93b3-4a4d-8dc5-0d2ca5a875d2","sys_memory_total_mb":32606,"sys_memory_max_used_mb":18484,"sys_memory_max_usage_per":56,"gpu_adapter_index":0,"gpu_adapter_name":"NVIDIA GeForce RTX 2070","gpu_dedicated_total_mb":8006,"gpu_dedicated_max_used_mb":16,"gpu_shared_total_mb":16303,"gpu_shared_max_used_mb":10,"nrd_room_id":"6a82cf975a8a4e29d6e0f6c4","content3_string":"4.37.0.9232","signal_connecting_time":140,"vc_delay_create_pc_ms":4,"vc_delay_ice_start_ms":4,"vc_delay_ice_offer_ms":51,"vc_delay_ice_answer_ms":73,"vc_delay_ice_connected_ms":231,"vc_delay_ice_set_offer_ms":73,"vc_delay_ice_set_ans_ms":78,"vc_delay_ice_set_off_ms":73,"vc_delay_send_rtp_timestamp":1038888662,"vc_delay_send_start_capture_ms":124,"vc_delay_send_captured_ms":320,"vc_delay_send_captured_broadcast_ms":361,"vc_delay_send_encode_start_ms":509,"vc_delay_send_encode_finish_ms":516,"vc_delay_send_pacer_exit_ms":524,"vc_delay_first_frame_size":0,"avg_input_delay_ms":0,"avg_input_delay_ratio":0.0,"avg_max_input_delay_ms":0,"p90_input_delay_ms":0,"p99_input_delay_ms":0,"dc_msg_bytes_sent":3790,"dc_msg_bytes_recv":44863,"dc_msg_bytes_proto_sent":22912,"dc_msg_bytes_proto_recv":69968,"dc_msg_bytes_proto_kcp_sent":21312,"dc_msg_bytes_proto_kcp_recv":62668,"dc_pro_kcp_rsfec_send_bytes":0,"dc_pro_kcp_rsfec_recv_bytes":0,"dc_pro_kcp_valid_recv":13,"dc_pro_kcp_resend_valid_recv":0,"dc_pro_kcp_rsfec_valid_recv":0,"geo_exit_ip":"106.106.106.106","geo_region":1,"candidate_type":"prflx","protocol":"udp","local_ip":"106.106.106.106","remote_ip":"59.59.59.59","local_type":"srflx","remote_type":"prflx","local_relay_protocol":"","remote_relay_protocol":"","network_type":"wifi","client_timestamp":1786957761040,"band_width":653092,"receive_remote_stats":1,"video_track_index":0,"renderer_impl":"","decoder_impl":"DX11VA","total_packets_received":3706,"total_packets_lost":0,"total_received_frames":882,"total_decoded_frames":881,"total_actual_rendered_frames":393,"total_key_frames_decoded":2,"total_retransmitted_packets_recovered":0,"total_retransmitted_packets_received":206,"total_fec_packets_recovered":0,"total_fec_packets_received":815,"avg_decode_fps":29,"avg_render_fps":29,"avg_received_fps":29,"avg_assembly_ms_interval":0,"max_assembly_ms_interval":2,"avg_decode_ms_interval":5,"max_decode_ms_interval":17,"avg_processing_delay_interval":5,"max_processing_delay_interval":17,"avg_current_delay_ms_interval":10,"avg_target_delay_ms_interval":10,"avg_jitter_buffer_ms_interval":0,"avg_render_delay_ms_interval":10,"avg_delay_ms_interval":13,"streamer_avg_actual_fps":27,"streamer_avg_actual_received_fps":29,"streamer_avg_sending_delay_interval":10,"streamer_max_sending_delay_interval":13,"streamer_avg_frame_total_delay":29,"streamer_p99_frame_total_delay":118,"streamer_p90_frame_total_delay":28,"streamer_p50_frame_total_delay":23,"streamer_frame_capture_delay_ms_p50":0,"streamer_frame_capture_delay_ms_p90":1,"streamer_frame_encode_delay_ms_p50":12,"streamer_frame_encode_delay_ms_p90":12,"streamer_frame_pacer_delay_ms_p50":0,"streamer_frame_pacer_delay_ms_p90":0,"streamer_frame_transport_delay_ms_p50":6,"streamer_frame_transport_delay_ms_p90":9,"streamer_frame_assembly_delay_ms_p50":0,"streamer_frame_assembly_delay_ms_p90":1,"streamer_frame_decode_delay_ms_p50":5,"streamer_frame_decode_delay_ms_p90":8,"streamer_frame_e2e_delay_ms_avg":23,"streamer_frame_e2e_delay_ms_p50":23,"streamer_frame_e2e_delay_ms_p90":28,"streamer_frame_e2e_delay_ms_p99":40,"total_small_jank_count":0,"total_jank_count":1,"total_big_jank_count":0,"total_jank_duration_ms":306,"streamer_p90_packet_loss_rate":0.0,"streamer_p90_rtt":11.0,"jank_avg_rtt":0.0,"jank_rtt_p50":0.0,"jank_rtt_p90":0.0,"jank_avg_pkt_loss":0.0,"jank_pkt_loss_p50":0.0,"jank_pkt_loss_p90":0.0,"jank_avg_assembly_ms":0,"jank_max_assembly_ms":0,"jank_avg_processing_delay_ms":13,"jank_max_processing_delay_ms":13,"pre_switch_1_loss_rate":-1.0,"pre_switch_1_fps":-1.0,"pre_switch_1_bitrate":-1.0,"pre_switch_1_latency":-1.0,"after_switch_1_loss_rate":-1.0,"after_switch_1_fps":-1.0,"after_switch_1_bitrate":-1.0,"after_switch_1_latency":-1.0,"pre_switch_2_loss_rate":-1.0,"pre_switch_2_fps":-1.0,"pre_switch_2_bitrate":-1.0,"pre_switch_2_latency":-1.0,"after_switch_2_loss_rate":-1.0,"after_switch_2_fps":-1.0,"after_switch_2_bitrate":-1.0,"after_switch_2_latency":-1.0,"pre_manual_switch_loss_rate":-1.0,"pre_manual_switch_fps":-1.0,"pre_manual_switch_bitrate":-1.0,"pre_manual_switch_latency":-1.0,"after_manual_switch_loss_rate":0.0,"after_manual_switch_fps":26.333333333333332,"after_manual_switch_bitrate":696130.6666666666,"after_manual_switch_latency":27.22222222222222,"media_inbounds":[{"video_track_index":0,"renderer_impl":"","decoder_impl":"DX11VA","total_packets_received":3706,"total_packets_lost":0,"total_received_frames":882,"total_decoded_frames":881,"total_actual_rendered_frames":393,"total_key_frames_decoded":2,"total_retransmitted_packets_recovered":0,"total_retransmitted_packets_received":206,"total_fec_packets_recovered":0,"total_fec_packets_received":815,"avg_decode_fps":29,"avg_render_fps":29,"avg_received_fps":29,"avg_assembly_ms_interval":0,"max_assembly_ms_interval":2,"avg_decode_ms_interval":5,"max_decode_ms_interval":17,"avg_processing_delay_interval":5,"max_processing_delay_interval":17,"avg_current_delay_ms_interval":10,"avg_target_delay_ms_interval":10,"avg_jitter_buffer_ms_interval":0,"avg_render_delay_ms_interval":10,"avg_delay_ms_interval":13,"streamer_avg_actual_fps":27,"streamer_avg_actual_received_fps":29,"streamer_avg_sending_delay_interval":10,"streamer_max_sending_delay_interval":13,"streamer_avg_frame_total_delay":29,"streamer_p99_frame_total_delay":118,"streamer_p90_frame_total_delay":28,"streamer_p50_frame_total_delay":23,"streamer_frame_capture_delay_ms_p50":0,"streamer_frame_capture_delay_ms_p90":1,"streamer_frame_encode_delay_ms_p50":12,"streamer_frame_encode_delay_ms_p90":12,"streamer_frame_pacer_delay_ms_p50":0,"streamer_frame_pacer_delay_ms_p90":0,"streamer_frame_transport_delay_ms_p50":6,"streamer_frame_transport_delay_ms_p90":9,"streamer_frame_assembly_delay_ms_p50":0,"streamer_frame_assembly_delay_ms_p90":1,"streamer_frame_decode_delay_ms_p50":5,"streamer_frame_decode_delay_ms_p90":8,"streamer_frame_e2e_delay_ms_avg":23,"streamer_frame_e2e_delay_ms_p50":23,"streamer_frame_e2e_delay_ms_p90":28,"streamer_frame_e2e_delay_ms_p99":40,"total_small_jank_count":0,"total_jank_count":1,"total_big_jank_count":0,"total_jank_duration_ms":306,"streamer_p90_packet_loss_rate":0.0,"streamer_p90_rtt":11.0,"jank_avg_rtt":0.0,"jank_rtt_p50":0.0,"jank_rtt_p90":0.0,"jank_avg_pkt_loss":0.0,"jank_pkt_loss_p50":0.0,"jank_pkt_loss_p90":0.0,"jank_avg_assembly_ms":0,"jank_max_assembly_ms":0,"jank_avg_processing_delay_ms":13,"jank_max_processing_delay_ms":13,"pre_switch_1_loss_rate":-1.0,"pre_switch_1_fps":-1.0,"pre_switch_1_bitrate":-1.0,"pre_switch_1_latency":-1.0,"after_switch_1_loss_rate":-1.0,"after_switch_1_fps":-1.0,"after_switch_1_bitrate":-1.0,"after_switch_1_latency":-1.0,"pre_switch_2_loss_rate":-1.0,"pre_switch_2_fps":-1.0,"pre_switch_2_bitrate":-1.0,"pre_switch_2_latency":-1.0,"after_switch_2_loss_rate":-1.0,"after_switch_2_fps":-1.0,"after_switch_2_bitrate":-1.0,"after_switch_2_latency":-1.0,"pre_manual_switch_loss_rate":-1.0,"pre_manual_switch_fps":-1.0,"pre_manual_switch_bitrate":-1.0,"pre_manual_switch_latency":-1.0,"after_manual_switch_loss_rate":0.0,"after_manual_switch_fps":26.333333333333332,"after_manual_switch_bitrate":696130.6666666666,"after_manual_switch_latency":27.22222222222222}],"video_track_index":0,"capture_impl":"GDI","encoder_impl":"NVIDIA NVENC","avg_encoder_input_fps":29.846471382075098,"avg_encoder_actual_input_fps":29.846471382075098,"avg_encoder_fps":29.63157894736842,"total_frames_captured":1121,"total_frames_captured_synced":885,"total_actual_frames_captured":1121,"total_frames_encoded":1117,"total_frames_dropped":3,"total_key_frames_encoded":2,"avg_media_bitrate_bps":452851,"avg_request_bps":2315964,"retransmitted_bytes_sent":2116,"total_nack_count":1,"total_nacked_packets":4,"total_unique_nacked_packets":4,"total_key_req_count":0,"avg_nack_bps":0,"retrans_limited_seconds":0,"avg_retrans_limited_mbps":0.0,"max_retrans_limited_mbps":0.0,"avg_fec_bps":179184,"avg_rtx_bps":0,"avg_bwe_bps":3488888,"avg_probe_bps":11554594,"link_pressure_active_time_ms":0,"link_pressure_detected_time_ms":0,"link_pressure_pearson_r_p50":0.0,"link_pressure_pearson_r_p90":0.0,"link_pressure_pearson_r_p99":0.0,"link_pressure_packet_loss_p50":0.0,"link_pressure_packet_loss_p90":0.0,"link_pressure_packet_loss_p99":0.0,"burst_groups_total":30,"burst_hit_active_time_ms":0,"burst_hit_correlation_current":0.0,"burst_hit_window_loss_ratio_current":0.0,"burst_hit_window_groups_current":0,"burst_max_spread_delay_ms_current":0,"burst_max_loss_ratio_current":0.0,"burst_max_sent_bytes_current":0,"burst_transport_send_span_ms_p50":1,"burst_transport_send_span_ms_p90":1,"burst_credible_capacity_count":20,"burst_credible_cap_mbps_p50":62.43,"burst_credible_cap_mbps_p90":109.01,"video_frames_total":1115,"not_bursted_video_frame_total":1,"long_queue_media_rate_update_count":830,"avg_padding_bitrate_bps":0,"avg_total_bitrate_bps":515752,"qp_avg":21,"avg_send_delay":11,"max_send_delay":13,"avg_pacer_delay":0,"max_pacer_delay":1,"avg_encode_delay":10,"max_encode_delay":12,"setting_resolution_percentage":"[{\"setting_resolution_count_1920x1080\":38}]","setting_fps_percentage":"[{\"setting_fps_count_60\":38}]","resolution_percentage":"[{\"resolution_count_1920x1080\":38}]","frame_quality_percentage":"[{\"frame_quality_count_4\":38}]","auto_frame_quality_percentage":"[{\"auto_frame_quality_count_undefined\":38}]","pre_switch_1_loss_rate":-1.0,"pre_switch_1_fps":-1.0,"pre_switch_1_bitrate":-1.0,"pre_switch_1_latency":-1.0,"after_switch_1_loss_rate":-1.0,"after_switch_1_fps":-1.0,"after_switch_1_bitrate":-1.0,"after_switch_1_latency":-1.0,"pre_switch_2_loss_rate":-1.0,"pre_switch_2_fps":-1.0,"pre_switch_2_bitrate":-1.0,"pre_switch_2_latency":-1.0,"after_switch_2_loss_rate":-1.0,"after_switch_2_fps":-1.0,"after_switch_2_bitrate":-1.0,"after_switch_2_latency":-1.0,"pre_manual_switch_loss_rate":-1.0,"pre_manual_switch_fps":-1.0,"pre_manual_switch_bitrate":-1.0,"pre_manual_switch_latency":-1.0,"after_manual_switch_loss_rate":0.0,"after_manual_switch_fps":29.555555555555557,"after_manual_switch_bitrate":878068.0,"after_manual_switch_latency":21.666666666666668,"media_outbounds":[{"video_track_index":0,"capture_impl":"GDI","encoder_impl":"NVIDIA NVENC","avg_encoder_input_fps":29.846471382075098,"avg_encoder_actual_input_fps":29.846471382075098,"avg_encoder_fps":29.63157894736842,"total_frames_captured":1121,"total_frames_captured_synced":885,"total_actual_frames_captured":1121,"total_frames_encoded":1117,"total_frames_dropped":3,"total_key_frames_encoded":2,"avg_media_bitrate_bps":452851,"avg_request_bps":2315964,"retransmitted_bytes_sent":2116,"total_nack_count":1,"total_nacked_packets":4,"total_unique_nacked_packets":4,"total_key_req_count":0,"avg_nack_bps":0,"retrans_limited_seconds":0,"avg_retrans_limited_mbps":0.0,"max_retrans_limited_mbps":0.0,"avg_fec_bps":179184,"avg_rtx_bps":0,"avg_bwe_bps":3488888,"avg_probe_bps":11554594,"link_pressure_active_time_ms":0,"link_pressure_detected_time_ms":0,"link_pressure_pearson_r_p50":0.0,"link_pressure_pearson_r_p90":0.0,"link_pressure_pearson_r_p99":0.0,"link_pressure_packet_loss_p50":0.0,"link_pressure_packet_loss_p90":0.0,"link_pressure_packet_loss_p99":0.0,"burst_groups_total":30,"burst_hit_active_time_ms":0,"burst_hit_correlation_current":0.0,"burst_hit_window_loss_ratio_current":0.0,"burst_hit_window_groups_current":0,"burst_max_spread_delay_ms_current":0,"burst_max_loss_ratio_current":0.0,"burst_max_sent_bytes_current":0,"burst_transport_send_span_ms_p50":1,"burst_transport_send_span_ms_p90":1,"burst_credible_capacity_count":20,"burst_credible_cap_mbps_p50":62.43,"burst_credible_cap_mbps_p90":109.01,"video_frames_total":1115,"not_bursted_video_frame_total":1,"long_queue_media_rate_update_count":830,"avg_padding_bitrate_bps":0,"avg_total_bitrate_bps":515752,"qp_avg":21,"avg_send_delay":11,"max_send_delay":13,"avg_pacer_delay":0,"max_pacer_delay":1,"avg_encode_delay":10,"max_encode_delay":12,"setting_resolution_percentage":"[{\"setting_resolution_count_1920x1080\":38}]","setting_fps_percentage":"[{\"setting_fps_count_60\":38}]","resolution_percentage":"[{\"resolution_count_1920x1080\":38}]","frame_quality_percentage":"[{\"frame_quality_count_4\":38}]","auto_frame_quality_percentage":"[{\"auto_frame_quality_count_undefined\":38}]","pre_switch_1_loss_rate":-1.0,"pre_switch_1_fps":-1.0,"pre_switch_1_bitrate":-1.0,"pre_switch_1_latency":-1.0,"after_switch_1_loss_rate":-1.0,"after_switch_1_fps":-1.0,"after_switch_1_bitrate":-1.0,"after_switch_1_latency":-1.0,"pre_switch_2_loss_rate":-1.0,"pre_switch_2_fps":-1.0,"pre_switch_2_bitrate":-1.0,"pre_switch_2_latency":-1.0,"after_switch_2_loss_rate":-1.0,"after_switch_2_fps":-1.0,"after_switch_2_bitrate":-1.0,"after_switch_2_latency":-1.0,"pre_manual_switch_loss_rate":-1.0,"pre_manual_switch_fps":-1.0,"pre_manual_switch_bitrate":-1.0,"pre_manual_switch_latency":-1.0,"after_manual_switch_loss_rate":0.0,"after_manual_switch_fps":29.555555555555557,"after_manual_switch_bitrate":878068.0,"after_manual_switch_latency":21.666666666666668}]}
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] start disconnect 
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] peer connection closed
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] peer connection state change: 0 ec: 9007 
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] connection state error_code 9007 
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] insert signal connection header X-NRD-CONTROLLING:0
+[2026-08-17 17:09:21.580][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] close peer connection 
+[2026-08-17 17:09:21.581][I 37764][controlled] [session:1] stop audio capture track:0
+[2026-08-17 17:09:21.582][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnIceConnectionChange :closed
+[2026-08-17 17:09:21.582][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] candidate collect finished
+[2026-08-17 17:09:21.582][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] OnConnectionChange :closed
+[2026-08-17 17:09:21.582][I  6988][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] signaling state change : closed
+[2026-08-17 17:09:21.591][I 40860][controlled] NVIDIA NVENC video encoder start release
+[2026-08-17 17:09:21.591][I 40860][controlled] start release nvenc d3d11 encoder
+[2026-08-17 17:09:21.592][I 40860][controlled] DxgiFrame tex free addr: 0x1cf25ec01b8
+[2026-08-17 17:09:21.627][I 40860][controlled] nvenc d3d11 encoder release successfully
+[2026-08-17 17:09:21.627][I 40860][controlled] ~VideoEncoderFallbackWrapper() m_encoders size=3
+[2026-08-17 17:09:21.627][I 40860][controlled] start release nvenc d3d11 encoder
+[2026-08-17 17:09:21.627][I 40860][controlled] nvenc d3d11 encoder release successfully
+[2026-08-17 17:09:21.627][I 40860][controlled] d3d11 qsv encoder start release
+[2026-08-17 17:09:21.627][I 40860][controlled] d3d11 qsv video  release successfully
+[2026-08-17 17:09:21.627][I 40860][controlled] d3d11 qsv encoder start release
+[2026-08-17 17:09:21.627][I 40860][controlled] d3d11 qsv video  release successfully
+[2026-08-17 17:09:21.632][I 25480][controlled] streamer::AudioDeviceModuleImpl::StopPlayout
+[2026-08-17 17:09:21.632][I 25480][controlled] streamer::AudioDeviceTemplate<class streamer::capture::audio::DesktopAudioCapturer,class streamer::renderer::audio::VirtualMicrophoneRenderer>::Playing
+[2026-08-17 17:09:21.632][I 25480][controlled] output:  0
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] released control
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] ice connection count 1
+[2026-08-17 17:09:21.645][E 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] candidate collect ended or canceled
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1] send candidates finish
+[2026-08-17 17:09:21.645][E 21280][controlled] [session:1] [ice:1] StreamerDataChannelEventLoop, AsyncWaitStreamerData failed, err:2
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1] finish streamer data channel event listener
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:0] ice connection not found
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:0] is closed no need stop audio capture
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] receive left event 
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [i:a36f1770] release control
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] start disconnect ice connection
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1] [a:6e4e5571] [i:a36f1770] released control
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] ice connection count 1
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1]  cancel stats upload 
+[2026-08-17 17:09:21.645][I 21280][controlled] [session:1] [ice:1]  stats upload loop finish
+[2026-08-17 17:09:21.688][I  1608][controlled] [session:1] Received Message type (Event)
+[2026-08-17 17:14:09.344][I 21280][controlled] [session:1] signal connection refresh reconnect key
+[2026-08-17 17:14:09.367][I  1608][controlled] [session:1] Received Message type (ACK)
+[2026-08-17 17:14:09.367][I 21280][controlled] [session:1] refresh reconnect key success
+[2026-08-17 17:19:09.437][I 21280][controlled] [session:1] signal connection refresh reconnect key
+[2026-08-17 17:19:09.459][I  1608][controlled] [session:1] Received Message type (ACK)
+[2026-08-17 17:19:09.459][I 21280][controlled] [session:1] refresh reconnect key success
